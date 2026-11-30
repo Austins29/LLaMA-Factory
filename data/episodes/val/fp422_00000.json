@@ -1,0 +1,164 @@
+{
+  "episode_id": "fp422_00000",
+  "scene": "FloorPlan422",
+  "room_type": "bathroom",
+  "split": "val",
+  "goal_object_id": "Bathtub|-03.45|+00.18|+01.03",
+  "goal_object_type": "Bathtub",
+  "goal_position": {
+    "x": -3.4509999752044678,
+    "y": 0.17800000309944153,
+    "z": 1.0292409658432007
+  },
+  "instruction": "your goal is to reach the bathtub",
+  "template_id": 6,
+  "start_pose": {
+    "x": -1.0,
+    "y": 0.9008351564407349,
+    "z": 0.75,
+    "yaw": 90,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp422_00000/000.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008351564407349,
+        "z": 0.75,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp422_00000/001.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008351564407349,
+        "z": 0.75,
+        "yaw": 0.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp422_00000/002.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 0.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp422_00000/003.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp422_00000/004.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp422_00000/005.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp422_00000/006.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp422_00000/007.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp422_00000/008.jpg",
+      "pose": {
+        "x": -2.25,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp422_00000/009.jpg",
+      "pose": {
+        "x": -2.5,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp422_00000/010.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9008351564407349,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateLeft",
+    "MoveAhead",
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "Done"
+  ],
+  "num_frames": 11,
+  "num_move_actions": 8,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.702
+}

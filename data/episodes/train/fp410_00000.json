@@ -1,0 +1,200 @@
+{
+  "episode_id": "fp410_00000",
+  "scene": "FloorPlan410",
+  "room_type": "bathroom",
+  "split": "train",
+  "goal_object_id": "Bathtub|-04.08|+00.30|+02.48",
+  "goal_object_type": "Bathtub",
+  "goal_position": {
+    "x": -4.080999851226807,
+    "y": 0.2970810532569885,
+    "z": 2.4800000190734863
+  },
+  "instruction": "walk over to the bathtub",
+  "template_id": 2,
+  "start_pose": {
+    "x": -4.0,
+    "y": 0.9003945589065552,
+    "z": 4.5,
+    "yaw": 180,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp410_00000/000.jpg",
+      "pose": {
+        "x": -4.0,
+        "y": 0.9003945589065552,
+        "z": 4.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp410_00000/001.jpg",
+      "pose": {
+        "x": -4.0,
+        "y": 0.9003945589065552,
+        "z": 4.5,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp410_00000/002.jpg",
+      "pose": {
+        "x": -3.75,
+        "y": 0.9003945589065552,
+        "z": 4.5,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp410_00000/003.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 4.5,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp410_00000/004.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 4.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp410_00000/005.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 4.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp410_00000/006.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 4.0,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp410_00000/007.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 3.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp410_00000/008.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 3.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp410_00000/009.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 3.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp410_00000/010.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 3.0,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp410_00000/011.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 2.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp410_00000/012.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 2.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp410_00000/013.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9003945589065552,
+        "z": 2.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "Done"
+  ],
+  "num_frames": 14,
+  "num_move_actions": 10,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.581
+}

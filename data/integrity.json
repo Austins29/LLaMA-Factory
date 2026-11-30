@@ -1,0 +1,86 @@
+{
+  "data": "e:\\Documents\\\u5927\u56db\u4e0a\\ece498\\data_v4",
+  "episodes": 937,
+  "clean_episodes": 937,
+  "samples": 16384,
+  "frames": 16384,
+  "issues": {},
+  "by_split": {
+    "heldout": 72,
+    "test": 69,
+    "train": 700,
+    "val": 96
+  },
+  "by_room_type": {
+    "living_room": 231,
+    "kitchen": 240,
+    "bedroom": 238,
+    "bathroom": 228
+  },
+  "goal_types": {
+    "Bed": 74,
+    "Toilet": 71,
+    "Bathtub": 71,
+    "DeskLamp": 66,
+    "CounterTop": 65,
+    "Sink": 51,
+    "HousePlant": 50,
+    "CoffeeMachine": 47,
+    "Television": 46,
+    "Microwave": 44,
+    "Fridge": 42,
+    "Dresser": 42,
+    "Desk": 41,
+    "FloorLamp": 40,
+    "Toaster": 40,
+    "Sofa": 39,
+    "ArmChair": 29,
+    "DiningTable": 27,
+    "ShelvingUnit": 18,
+    "Chair": 11,
+    "Box": 8,
+    "CoffeeTable": 6,
+    "Shelf": 4,
+    "SideTable": 2,
+    "Cabinet": 2,
+    "Desktop": 1
+  },
+  "actions": {
+    "MoveAhead": 12050,
+    "RotateLeft": 1576,
+    "RotateRight": 1821,
+    "Done": 937
+  },
+  "teleports_total": 10,
+  "bad_tile_frac_max": 0.0938,
+  "largest_bad_region": 6,
+  "bad_tile_frac_mean": 0.0004,
+  "worst_frames": [
+    [
+      6,
+      "frames/fp211_00002/016.jpg"
+    ],
+    [
+      5,
+      "frames/fp211_00002/017.jpg"
+    ],
+    [
+      4,
+      "frames/fp211_00008/011.jpg"
+    ],
+    [
+      4,
+      "frames/fp211_00007/010.jpg"
+    ],
+    [
+      4,
+      "frames/fp211_00002/006.jpg"
+    ]
+  ],
+  "goal_dist_at_end": {
+    "min": 0.37,
+    "median": 0.73,
+    "max": 1.36
+  },
+  "bad_frames": []
+}

@@ -1,0 +1,200 @@
+{
+  "episode_id": "fp26_00001",
+  "scene": "FloorPlan26",
+  "room_type": "kitchen",
+  "split": "test",
+  "goal_object_id": "Microwave|-00.39|+00.92|+00.22",
+  "goal_object_type": "Microwave",
+  "goal_position": {
+    "x": -0.3918815851211548,
+    "y": 0.917016863822937,
+    "z": 0.2238648384809494
+  },
+  "instruction": "your goal is to reach the microwave",
+  "template_id": 6,
+  "start_pose": {
+    "x": -2.5,
+    "y": 0.9015909433364868,
+    "z": 1.5,
+    "yaw": 270,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp26_00001/000.jpg",
+      "pose": {
+        "x": -2.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp26_00001/001.jpg",
+      "pose": {
+        "x": -2.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 0.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp26_00001/002.jpg",
+      "pose": {
+        "x": -2.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp26_00001/003.jpg",
+      "pose": {
+        "x": -2.25,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp26_00001/004.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp26_00001/005.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp26_00001/006.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp26_00001/007.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp26_00001/008.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp26_00001/009.jpg",
+      "pose": {
+        "x": -0.75,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp26_00001/010.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp26_00001/011.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.9015907049179077,
+        "z": 1.5,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp26_00001/012.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.9015907049179077,
+        "z": 1.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp26_00001/013.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.9015907049179077,
+        "z": 1.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateRight",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "Done"
+  ],
+  "num_frames": 14,
+  "num_move_actions": 10,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.784
+}

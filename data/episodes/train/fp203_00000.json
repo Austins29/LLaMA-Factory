@@ -1,0 +1,356 @@
+{
+  "episode_id": "fp203_00000",
+  "scene": "FloorPlan203",
+  "room_type": "living_room",
+  "split": "train",
+  "goal_object_id": "ArmChair|+00.42|+00.01|+05.13",
+  "goal_object_type": "ArmChair",
+  "goal_position": {
+    "x": 0.4200007915496826,
+    "y": 0.014211803674697876,
+    "z": 5.129002094268799
+  },
+  "instruction": "head towards the armchair",
+  "template_id": 4,
+  "start_pose": {
+    "x": -5.5,
+    "y": 0.9070531129837036,
+    "z": 6.5,
+    "yaw": 90,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp203_00000/000.jpg",
+      "pose": {
+        "x": -5.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp203_00000/001.jpg",
+      "pose": {
+        "x": -5.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp203_00000/002.jpg",
+      "pose": {
+        "x": -5.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp203_00000/003.jpg",
+      "pose": {
+        "x": -4.75,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp203_00000/004.jpg",
+      "pose": {
+        "x": -4.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp203_00000/005.jpg",
+      "pose": {
+        "x": -4.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp203_00000/006.jpg",
+      "pose": {
+        "x": -4.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp203_00000/007.jpg",
+      "pose": {
+        "x": -3.75,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp203_00000/008.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp203_00000/009.jpg",
+      "pose": {
+        "x": -3.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp203_00000/010.jpg",
+      "pose": {
+        "x": -3.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp203_00000/011.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp203_00000/012.jpg",
+      "pose": {
+        "x": -2.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp203_00000/013.jpg",
+      "pose": {
+        "x": -2.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 14,
+      "file": "frames/fp203_00000/014.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 15,
+      "file": "frames/fp203_00000/015.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 16,
+      "file": "frames/fp203_00000/016.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 17,
+      "file": "frames/fp203_00000/017.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 18,
+      "file": "frames/fp203_00000/018.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 19,
+      "file": "frames/fp203_00000/019.jpg",
+      "pose": {
+        "x": -0.75,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 20,
+      "file": "frames/fp203_00000/020.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 21,
+      "file": "frames/fp203_00000/021.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 22,
+      "file": "frames/fp203_00000/022.jpg",
+      "pose": {
+        "x": 0.0,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 23,
+      "file": "frames/fp203_00000/023.jpg",
+      "pose": {
+        "x": 0.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 90.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 24,
+      "file": "frames/fp203_00000/024.jpg",
+      "pose": {
+        "x": 0.25,
+        "y": 0.9070531129837036,
+        "z": 6.5,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 25,
+      "file": "frames/fp203_00000/025.jpg",
+      "pose": {
+        "x": 0.25,
+        "y": 0.9070531129837036,
+        "z": 6.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 26,
+      "file": "frames/fp203_00000/026.jpg",
+      "pose": {
+        "x": 0.25,
+        "y": 0.9070531129837036,
+        "z": 6.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "Done"
+  ],
+  "num_frames": 27,
+  "num_move_actions": 25,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.887
+}

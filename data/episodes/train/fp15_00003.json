@@ -1,0 +1,212 @@
+{
+  "episode_id": "fp15_00003",
+  "scene": "FloorPlan15",
+  "room_type": "kitchen",
+  "split": "train",
+  "goal_object_id": "Toaster|-02.65|+00.90|+04.06",
+  "goal_object_type": "Toaster",
+  "goal_position": {
+    "x": -2.6540074348449707,
+    "y": 0.9025160074234009,
+    "z": 4.064000129699707
+  },
+  "instruction": "make your way to the toaster",
+  "template_id": 3,
+  "start_pose": {
+    "x": -0.25,
+    "y": 0.914953351020813,
+    "z": 2.75,
+    "yaw": 180,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp15_00003/000.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 2.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp15_00003/001.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 2.75,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp15_00003/002.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 2.75,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp15_00003/003.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 3.0,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp15_00003/004.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp15_00003/005.jpg",
+      "pose": {
+        "x": -0.25,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp15_00003/006.jpg",
+      "pose": {
+        "x": -0.5,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp15_00003/007.jpg",
+      "pose": {
+        "x": -0.75,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp15_00003/008.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp15_00003/009.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp15_00003/010.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp15_00003/011.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp15_00003/012.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp15_00003/013.jpg",
+      "pose": {
+        "x": -2.25,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 270.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 14,
+      "file": "frames/fp15_00003/014.jpg",
+      "pose": {
+        "x": -2.25,
+        "y": 0.914953351020813,
+        "z": 3.25,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateLeft",
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "Done"
+  ],
+  "num_frames": 15,
+  "num_move_actions": 10,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.909
+}

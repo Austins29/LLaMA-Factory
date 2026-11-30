@@ -1,0 +1,272 @@
+{
+  "episode_id": "fp20_00007",
+  "scene": "FloorPlan20",
+  "room_type": "kitchen",
+  "split": "train",
+  "goal_object_id": "Sink|-00.11|+00.89|-02.01",
+  "goal_object_type": "Sink",
+  "goal_position": {
+    "x": -0.10999999940395355,
+    "y": 0.8930000066757202,
+    "z": -2.009999990463257
+  },
+  "instruction": "walk over to the sink",
+  "template_id": 2,
+  "start_pose": {
+    "x": 1.25,
+    "y": 0.9009991884231567,
+    "z": 1.0,
+    "yaw": 270,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp20_00007/000.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 1.0,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp20_00007/001.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 1.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp20_00007/002.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 0.75,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp20_00007/003.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 0.5,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp20_00007/004.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 0.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp20_00007/005.jpg",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": 0.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp20_00007/006.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": 0.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp20_00007/007.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": 0.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp20_00007/008.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": 0.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp20_00007/009.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -0.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp20_00007/010.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -0.5,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp20_00007/011.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -0.75,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp20_00007/012.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -1.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp20_00007/013.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 14,
+      "file": "frames/fp20_00007/014.jpg",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 15,
+      "file": "frames/fp20_00007/015.jpg",
+      "pose": {
+        "x": 0.75,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 16,
+      "file": "frames/fp20_00007/016.jpg",
+      "pose": {
+        "x": 0.5,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 17,
+      "file": "frames/fp20_00007/017.jpg",
+      "pose": {
+        "x": 0.25,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 18,
+      "file": "frames/fp20_00007/018.jpg",
+      "pose": {
+        "x": -0.0,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 19,
+      "file": "frames/fp20_00007/019.jpg",
+      "pose": {
+        "x": -0.0,
+        "y": 0.9009991884231567,
+        "z": -1.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateLeft",
+    "Done"
+  ],
+  "num_frames": 20,
+  "num_move_actions": 14,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.768
+}

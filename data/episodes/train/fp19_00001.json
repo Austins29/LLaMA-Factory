@@ -1,0 +1,152 @@
+{
+  "episode_id": "fp19_00001",
+  "scene": "FloorPlan19",
+  "room_type": "kitchen",
+  "split": "train",
+  "goal_object_id": "CoffeeMachine|-03.10|+00.84|-00.19",
+  "goal_object_type": "CoffeeMachine",
+  "goal_position": {
+    "x": -3.103996515274048,
+    "y": 0.8375052213668823,
+    "z": -0.1852201372385025
+  },
+  "instruction": "walk over to the coffee machine",
+  "template_id": 2,
+  "start_pose": {
+    "x": -1.25,
+    "y": 0.9023619890213013,
+    "z": -1.25,
+    "yaw": 180,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp19_00001/000.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -1.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp19_00001/001.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -1.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp19_00001/002.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -1.25,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp19_00001/003.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -1.0,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp19_00001/004.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -0.75,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp19_00001/005.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -0.5,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp19_00001/006.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -0.25,
+        "yaw": 9.659346687840298e-06,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp19_00001/007.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9023619890213013,
+        "z": -0.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp19_00001/008.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.9023619890213013,
+        "z": -0.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp19_00001/009.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9023619890213013,
+        "z": -0.25,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateRight",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "Done"
+  ],
+  "num_frames": 10,
+  "num_move_actions": 6,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 1.356
+}

@@ -1,0 +1,200 @@
+{
+  "episode_id": "fp421_00005",
+  "scene": "FloorPlan421",
+  "room_type": "bathroom",
+  "split": "val",
+  "goal_object_id": "CounterTop|-00.35|+00.01|+01.45",
+  "goal_object_type": "CounterTop",
+  "goal_position": {
+    "x": -0.3499999940395355,
+    "y": 0.004999999888241291,
+    "z": 1.453663945198059
+  },
+  "instruction": "your goal is to reach the counter",
+  "template_id": 6,
+  "start_pose": {
+    "x": -2.0,
+    "y": 0.9008256196975708,
+    "z": 3.25,
+    "yaw": 180,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp421_00005/000.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp421_00005/001.jpg",
+      "pose": {
+        "x": -2.0,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp421_00005/002.jpg",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp421_00005/003.jpg",
+      "pose": {
+        "x": -1.5,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp421_00005/004.jpg",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp421_00005/005.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp421_00005/006.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 3.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp421_00005/007.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 3.0,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp421_00005/008.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 2.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp421_00005/009.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 2.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 10,
+      "file": "frames/fp421_00005/010.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 2.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 11,
+      "file": "frames/fp421_00005/011.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 2.0,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 12,
+      "file": "frames/fp421_00005/012.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 1.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 13,
+      "file": "frames/fp421_00005/013.jpg",
+      "pose": {
+        "x": -1.0,
+        "y": 0.9008256196975708,
+        "z": 1.75,
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      }
+    }
+  ],
+  "labels": [
+    "RotateLeft",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateLeft",
+    "Done"
+  ],
+  "num_frames": 14,
+  "num_move_actions": 10,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 0.714
+}

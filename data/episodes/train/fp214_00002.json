@@ -1,0 +1,152 @@
+{
+  "episode_id": "fp214_00002",
+  "scene": "FloorPlan214",
+  "room_type": "living_room",
+  "split": "train",
+  "goal_object_id": "FloorLamp|-04.51|+00.03|+00.66",
+  "goal_object_type": "FloorLamp",
+  "goal_position": {
+    "x": -4.513998508453369,
+    "y": 0.027412891387939453,
+    "z": 0.6638306975364685
+  },
+  "instruction": "go to the floor lamp",
+  "template_id": 0,
+  "start_pose": {
+    "x": -2.75,
+    "y": 0.9204407930374146,
+    "z": 2.75,
+    "yaw": 180,
+    "horizon": 0
+  },
+  "frames": [
+    {
+      "step": 0,
+      "file": "frames/fp214_00002/000.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 2.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 1,
+      "file": "frames/fp214_00002/001.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 2.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 2,
+      "file": "frames/fp214_00002/002.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 2.25,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 3,
+      "file": "frames/fp214_00002/003.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 2.0,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 4,
+      "file": "frames/fp214_00002/004.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 1.75,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 5,
+      "file": "frames/fp214_00002/005.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 1.5,
+        "yaw": 180.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 6,
+      "file": "frames/fp214_00002/006.jpg",
+      "pose": {
+        "x": -2.75,
+        "y": 0.9204403758049011,
+        "z": 1.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 7,
+      "file": "frames/fp214_00002/007.jpg",
+      "pose": {
+        "x": -3.0,
+        "y": 0.9204403758049011,
+        "z": 1.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 8,
+      "file": "frames/fp214_00002/008.jpg",
+      "pose": {
+        "x": -3.25,
+        "y": 0.9204403758049011,
+        "z": 1.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    },
+    {
+      "step": 9,
+      "file": "frames/fp214_00002/009.jpg",
+      "pose": {
+        "x": -3.5,
+        "y": 0.9204403758049011,
+        "z": 1.5,
+        "yaw": 270.0,
+        "horizon": 0.0
+      }
+    }
+  ],
+  "labels": [
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "RotateRight",
+    "MoveAhead",
+    "MoveAhead",
+    "MoveAhead",
+    "Done"
+  ],
+  "num_frames": 10,
+  "num_move_actions": 8,
+  "teleports_used": 0,
+  "success": true,
+  "goal_visible_at_end": true,
+  "goal_dist_at_end": 1.314
+}
