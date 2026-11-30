@@ -1,0 +1,19 @@
+1. Project Title: Embodied VLN Agent via Supervised Fine-Tuning (SFT) of a Compact VLM
+
+Project Description
+
+A compact vision-language model can learn to select navigation actions from demonstrations collected in simulation. This project will construct a small dataset of visual observations, language goals, recent action history, and expert next actions, using simulator shortest paths or a scripted teacher. A pretrained compact VLM will be adapted through LoRA or another parameter-efficient method to output discrete actions. The project will compare the pretrained prompting baseline with the adapted model and examine the effects of data quantity, history length, and held-out scenes. Training will be restricted to adapters or a small action head, using downsampled images and bounded observation histories. Evaluation will include closed-loop execution rather than action prediction alone.
+
+Expected Outcome
+
+A simulated navigation dataset containing approximately 5,000 to 15,000 decision samples and a compact adapted VLM. Experiments will report held-out action accuracy, closed-loop task success, repeated actions, training memory, and inference cost.
+
+Suggested Tools and Models
+
+- AI2-THOR: https://github.com/allenai/ai2thor
+- Qwen3-VL compact models and fine-tuning: https://github.com/QwenLM/Qwen3-VL
+- LLaMA-Factory: https://github.com/hiyouga/LLaMA-Factory
+- PEFT: https://github.com/huggingface/peft
+- Dataset: EB-Navigation trajectories: https://huggingface.co/datasets/EmbodiedBench/EB-Nav_trajectory_dataset
+- Dataset: ALFRED simulated trajectories: https://github.com/askforalfred/alfred/tree/master/data
+- Dataset: ProcTHOR-10K scenes: https://procthor.allenai.org/

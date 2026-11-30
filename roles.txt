@@ -1,0 +1,21 @@
+Roles (5 of us):
+
+1. Simulator + expert teacher
+Technical: set up AI2-THOR, implement the shortest-path expert, generate navigation episodes
+Simple: build the virtual house and a “perfect guide” that shows the correct moves
+
+2. Dataset
+Technical: import EB-Nav trajectories, convert samples to LLaMA-Factory format, create train / held-out scene splits, dataset statistics
+Simple: collect the examples, clean them, and get them ready for training
+
+3. Training (Austin)
+Technical: LoRA fine-tuning of Qwen3-VL with LLaMA-Factory, hyperparameter tuning, logging training memory
+Simple: teach the model using the data on his GPU
+
+4. Closed-loop evaluation
+Technical: prompting baseline, model → action → simulator loop, success rate / repeated-action metrics, replay videos
+Simple: let the model walk around the virtual house by itself, check how often it reaches the goal, and record videos
+
+5. Experiments + report lead
+Technical: ablations (data size, history length, held-out scenes), inference cost, tables and plots, report and slides
+Simple: run the comparisons, make the charts, and put the report and slides together
