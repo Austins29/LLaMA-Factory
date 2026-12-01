@@ -1,4 +1,5 @@
 {
+  "_note": "CAUTION: 'episodes' and 'samples' below count only the LAST invocation of the generator (636 episodes / 11126 samples) because that train run was resumed with --resume after an interruption. The true train totals are episodes = 700, samples = 12257. Use data/README.md section 1, data/episodes.jsonl or data/integrity.json for authoritative numbers; the per-split / per-room / goal breakdowns in this file also cover only the 636-episode invocation. reject_reasons / seconds / teleports are correct.",
   "episodes": 636,
   "samples": 11126,
   "by_split": {

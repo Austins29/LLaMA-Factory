@@ -1,4 +1,4 @@
-# data_v4 — iTHOR 导航数据集（项目第 1 步产出）
+# data — iTHOR 导航数据集（项目第 1 步产出）
 
 本目录是用 **AI2-THOR (ai2thor 4.3.0)** 在 iTHOR 的 120 个室内场景中，由**最短路径专家**自动演示生成的行为克隆数据集。
 每条 episode = 一次完整的"从起点走到目标物"的录制；训练样本由这些录制切分而来。
@@ -31,7 +31,7 @@
 ## 2. 目录结构
 
 ```
-data_v4/
+data/
 ├── episodes/
 │   ├── train/    fp1_00000.json, fp2_00000.json, ...      700 个
 │   ├── val/      fp23_00000.json, ...                      96 个
@@ -130,7 +130,7 @@ data_v4/
 
 ```bash
 cd navgen
-python check_dataset.py --data ../data_v4
+python check_dataset.py --data ../data
 ```
 
 Windows 侧已验证过这份拷贝，结果与生成端一致。
@@ -372,15 +372,15 @@ cd navgen
 source ~/venv-thor/bin/activate
 
 # train
-python episode_gen.py --out /home/sky/ece498/data_v4 --scenes train \
+python episode_gen.py --out /home/sky/ece498/data --scenes train \
     --num 700 --limit-per-scene 9 --seed 0 --backend cpu --restart-every-episodes 0
 
 # val / test / heldout（每组跑完立刻另存 stats）
 for spec in "val 96 1" "test 72 2" "heldout 72 3"; do
   set -- $spec
-  python episode_gen.py --out /home/sky/ece498/data_v4 --scenes $1 \
+  python episode_gen.py --out /home/sky/ece498/data --scenes $1 \
       --num $2 --limit-per-scene 6 --seed $3 --backend cpu --restart-every-episodes 0
-  cp /home/sky/ece498/data_v4/stats.json /home/sky/ece498/data_v4/stats_$1.json
+  cp /home/sky/ece498/data/stats.json /home/sky/ece498/data/stats_$1.json
 done
 ```
 

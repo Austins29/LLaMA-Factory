@@ -1,4 +1,4 @@
-# data_v4 — iTHOR Navigation Dataset (Step 1 Deliverable)
+# data — iTHOR Navigation Dataset (Step 1 Deliverable)
 
 A behaviour-cloning dataset generated automatically inside **AI2-THOR (ai2thor 4.3.0)** across the
 120 iTHOR indoor scenes, using a **shortest-path expert** as the teacher.
@@ -34,7 +34,7 @@ Room types: kitchen 240 / living_room 231 / bedroom 238 / bathroom 228.
 ## 2. Directory layout
 
 ```
-data_v4/
+data/
 ├── episodes/
 │   ├── train/    fp1_00000.json, fp2_00000.json, ...      700 files
 │   ├── val/      fp23_00000.json, ...                      96 files
@@ -133,7 +133,7 @@ Re-verify with:
 
 ```bash
 cd navgen
-python check_dataset.py --data ../data_v4
+python check_dataset.py --data ../data
 ```
 
 This Windows copy has been verified; results match the generation side exactly.
@@ -428,15 +428,15 @@ cd navgen
 source ~/venv-thor/bin/activate
 
 # train
-python episode_gen.py --out /home/sky/ece498/data_v4 --scenes train \
+python episode_gen.py --out /home/sky/ece498/data --scenes train \
     --num 700 --limit-per-scene 9 --seed 0 --backend cpu --restart-every-episodes 0
 
 # val / test / heldout (snapshot stats right after each run)
 for spec in "val 96 1" "test 72 2" "heldout 72 3"; do
   set -- $spec
-  python episode_gen.py --out /home/sky/ece498/data_v4 --scenes $1 \
+  python episode_gen.py --out /home/sky/ece498/data --scenes $1 \
       --num $2 --limit-per-scene 6 --seed $3 --backend cpu --restart-every-episodes 0
-  cp /home/sky/ece498/data_v4/stats.json /home/sky/ece498/data_v4/stats_$1.json
+  cp /home/sky/ece498/data/stats.json /home/sky/ece498/data/stats_$1.json
 done
 ```
 
