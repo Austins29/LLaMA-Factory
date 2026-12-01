@@ -1,0 +1,5 @@
+# Step 1 (simulator + expert teacher). Verified on WSL2 / Ubuntu 24.04 / py3.12.
+# Do NOT upgrade ai2thor: 5.x requires a hardware Vulkan driver, which WSL2 lacks.
+ai2thor==4.3.0
+Pillow>=10
+numpy<3
