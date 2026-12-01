@@ -1,0 +1,51 @@
+### Task 3 - LoRA SFT of Qwen3-VL-2B on the team VLN dataset (vln_h4)
+### Paths are relative to the task3_train folder (the run scripts cd there first).
+
+### model
+model_name_or_path: Qwen/Qwen3-VL-2B-Instruct
+image_max_pixels: 200704        # 448 x 448 = native frame size, ~196 image tokens
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: all                # LoRA on all linear layers of the language model
+freeze_vision_tower: true       # adapters only, per the project spec
+freeze_multi_modal_projector: true
+
+### dataset
+dataset_dir: ../vln_h4
+dataset: vln_train              # 12,257 decision steps
+eval_dataset: vln_val           # 1,658 steps, unseen scenes
+template: qwen3_vl_nothink
+cutoff_len: 512                 # prompt + image + one-word answer fits easily
+preprocessing_num_workers: 4
+dataloader_num_workers: 0       # safest on Windows
+
+### output
+output_dir: saves/base
+logging_steps: 10
+save_steps: 400
+save_total_limit: 2
+plot_loss: true
+overwrite_output_dir: true
+report_to: none
+
+### train
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 4  # effective batch 16 -> ~766 steps per epoch
+learning_rate: 1.0e-4
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+seed: 42
+
+### eval (loss on val during training; action accuracy comes from predict.ps1)
+per_device_eval_batch_size: 4
+eval_strategy: steps
+eval_steps: 200

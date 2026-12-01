@@ -1,0 +1,6 @@
+# Keep logs, plots, metrics and predictions from saves/ in git,
+# but leave out the large model files (share the adapter separately).
+saves/**/checkpoint-*/
+saves/**/*.safetensors
+saves/**/*.bin
+saves/**/tokenizer.json

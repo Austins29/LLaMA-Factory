@@ -1,0 +1,15 @@
+﻿{
+    "name":  "sw_r8",
+    "config":  "configs\\train_base.yaml",
+    "overrides":  [
+                      "num_train_epochs=1.0",
+                      "lora_rank=8",
+                      "lora_alpha=16"
+                  ],
+    "exit_code":  0,
+    "start":  "2026-12-01T06:50:05",
+    "end":  "2026-12-01T07:25:04",
+    "wall_seconds":  2098.5,
+    "idle_mem_mib":  2232,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

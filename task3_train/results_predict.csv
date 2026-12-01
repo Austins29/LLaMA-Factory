@@ -1,0 +1,5 @@
+run,split,samples,accuracy,invalid_rate,recall_MoveAhead,recall_RotateLeft,recall_RotateRight,recall_Done,total_s,ms_per_sample,peak_mem_mib,peak_minus_idle_mib
+base_model,heldout,1241,0.6358,0.0,0.842,0.0435,0.0,0.0833,113.4,91.4,6991,4705
+base_model,val,1658,0.6031,0.0,0.8157,0.0256,0.0,0.0938,178.2,107.5,7230,4783
+final,heldout,1241,0.7792,0.0,0.9048,0.3304,0.4154,0.5417,141,113.6,7254,4818
+final,val,1658,0.778,0.0,0.8934,0.3846,0.449,0.6354,142.8,86.1,7291,4871

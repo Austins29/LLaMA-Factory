@@ -1,0 +1,7 @@
+﻿{
+    "run":  "base_model",
+    "split":  "val",
+    "exit_code":  0,
+    "wall_seconds":  178.2,
+    "idle_mem_mib":  2447
+}

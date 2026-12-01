@@ -1,0 +1,15 @@
+﻿{
+    "name":  "smoke",
+    "config":  "configs\\train_base.yaml",
+    "overrides":  [
+                      "max_samples=200",
+                      "max_steps=20",
+                      "eval_steps=10"
+                  ],
+    "exit_code":  0,
+    "start":  "2026-12-01T04:56:44",
+    "end":  "2026-12-01T04:59:30",
+    "wall_seconds":  166.4,
+    "idle_mem_mib":  2218,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

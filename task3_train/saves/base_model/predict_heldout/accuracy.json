@@ -1,0 +1,46 @@
+{
+  "file": "saves\\base_model\\predict_heldout\\generated_predictions.jsonl",
+  "samples": 1241,
+  "accuracy": 0.6358,
+  "invalid_rate": 0.0,
+  "per_class_recall": {
+    "MoveAhead": {
+      "n": 924,
+      "recall": 0.842
+    },
+    "RotateLeft": {
+      "n": 115,
+      "recall": 0.0435
+    },
+    "RotateRight": {
+      "n": 130,
+      "recall": 0.0
+    },
+    "Done": {
+      "n": 72,
+      "recall": 0.0833
+    }
+  },
+  "predicted_distribution": {
+    "MoveAhead": 1036,
+    "Done": 157,
+    "RotateLeft": 40,
+    "RotateRight": 8
+  },
+  "confusion": {
+    "Done->Done": 6,
+    "Done->MoveAhead": 65,
+    "Done->RotateLeft": 1,
+    "MoveAhead->Done": 106,
+    "MoveAhead->MoveAhead": 778,
+    "MoveAhead->RotateLeft": 33,
+    "MoveAhead->RotateRight": 7,
+    "RotateLeft->Done": 15,
+    "RotateLeft->MoveAhead": 94,
+    "RotateLeft->RotateLeft": 5,
+    "RotateLeft->RotateRight": 1,
+    "RotateRight->Done": 30,
+    "RotateRight->MoveAhead": 99,
+    "RotateRight->RotateLeft": 1
+  }
+}
