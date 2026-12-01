@@ -1,0 +1,47 @@
+{
+  "file": "saves\\final\\predict_val\\generated_predictions.jsonl",
+  "samples": 1658,
+  "accuracy": 0.778,
+  "invalid_rate": 0.0,
+  "per_class_recall": {
+    "MoveAhead": {
+      "n": 1210,
+      "recall": 0.8934
+    },
+    "RotateLeft": {
+      "n": 156,
+      "recall": 0.3846
+    },
+    "RotateRight": {
+      "n": 196,
+      "recall": 0.449
+    },
+    "Done": {
+      "n": 96,
+      "recall": 0.6354
+    }
+  },
+  "predicted_distribution": {
+    "RotateLeft": 125,
+    "MoveAhead": 1267,
+    "RotateRight": 180,
+    "Done": 86
+  },
+  "confusion": {
+    "Done->Done": 61,
+    "Done->MoveAhead": 29,
+    "Done->RotateRight": 6,
+    "MoveAhead->Done": 17,
+    "MoveAhead->MoveAhead": 1081,
+    "MoveAhead->RotateLeft": 46,
+    "MoveAhead->RotateRight": 66,
+    "RotateLeft->Done": 4,
+    "RotateLeft->MoveAhead": 72,
+    "RotateLeft->RotateLeft": 60,
+    "RotateLeft->RotateRight": 20,
+    "RotateRight->Done": 4,
+    "RotateRight->MoveAhead": 85,
+    "RotateRight->RotateLeft": 19,
+    "RotateRight->RotateRight": 88
+  }
+}
