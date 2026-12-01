@@ -1,0 +1,13 @@
+﻿{
+    "name":  "final",
+    "config":  "configs\\train_base.yaml",
+    "overrides":  [
+                      "learning_rate=2.0e-4"
+                  ],
+    "exit_code":  0,
+    "start":  "2026-12-01T12:54:04",
+    "end":  "2026-12-01T14:01:53",
+    "wall_seconds":  4068.1,
+    "idle_mem_mib":  2140,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

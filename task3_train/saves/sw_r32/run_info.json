@@ -1,0 +1,15 @@
+﻿{
+    "name":  "sw_r32",
+    "config":  "configs\\train_base.yaml",
+    "overrides":  [
+                      "num_train_epochs=1.0",
+                      "lora_rank=32",
+                      "lora_alpha=64"
+                  ],
+    "exit_code":  0,
+    "start":  "2026-12-01T07:25:04",
+    "end":  "2026-12-01T08:00:10",
+    "wall_seconds":  2106.5,
+    "idle_mem_mib":  2262,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

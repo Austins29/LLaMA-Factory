@@ -1,0 +1,7 @@
+﻿{
+    "run":  "final",
+    "split":  "heldout",
+    "exit_code":  0,
+    "wall_seconds":  141,
+    "idle_mem_mib":  2436
+}

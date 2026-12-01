@@ -1,0 +1,14 @@
+﻿{
+    "name":  "sw_lr2e-4",
+    "config":  "configs\\train_base.yaml",
+    "overrides":  [
+                      "num_train_epochs=1.0",
+                      "learning_rate=2.0e-4"
+                  ],
+    "exit_code":  0,
+    "start":  "2026-12-01T06:14:33",
+    "end":  "2026-12-01T06:50:05",
+    "wall_seconds":  2131.9,
+    "idle_mem_mib":  2202,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}
