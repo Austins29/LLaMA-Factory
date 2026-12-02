@@ -1,0 +1,38 @@
+{
+  "policy": "model+lora",
+  "episodes": 72,
+  "success_1.5m": 0.2083,
+  "success_2.0m": 0.2222,
+  "oracle_success_1.5m": 0.4306,
+  "spl_1.5m": 0.1964,
+  "stopped_by_itself": 0.3056,
+  "timeouts": 0.6944,
+  "final_dist_median": 1.799,
+  "final_dist_mean": 2.134,
+  "steps_mean": 39.0278,
+  "expert_steps_mean": 17.2361,
+  "left_right_flips_per_ep": 0.0,
+  "episodes_with_full_spin": 0.0,
+  "revisited_states_per_ep": 26.0417,
+  "blocked_moves_per_ep": 25.2917,
+  "invalid_outputs_total": 0,
+  "policy_s_per_step": 4.884,
+  "sim_s_per_step": 0.2136,
+  "action_counts": {
+    "RotateLeft": 118,
+    "MoveAhead": 2509,
+    "RotateRight": 161,
+    "Done": 22
+  },
+  "success_1.5m_by_room": {
+    "bathroom": "5/18",
+    "bedroom": "7/18",
+    "kitchen": "2/18",
+    "living_room": "1/18"
+  },
+  "success_1.5m_by_template": {
+    "6": "2/26",
+    "7": "13/46"
+  },
+  "start_frame_diff_max": 2.71
+}

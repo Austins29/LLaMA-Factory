@@ -1,0 +1,17 @@
+{
+  "policy": "model",
+  "out": "runs/base_model",
+  "summarize": "None",
+  "data": "/home/doha/ECE498eai_final/data",
+  "split": "heldout",
+  "episodes": "None",
+  "limit": "None",
+  "max_steps": "50",
+  "history": "4",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "adapter": "None",
+  "dtype": "float32",
+  "threads": "None",
+  "seed": "0",
+  "no_video": "False"
+}

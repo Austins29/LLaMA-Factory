@@ -1,0 +1,35 @@
+{
+  "policy": "forward",
+  "episodes": 72,
+  "success_1.5m": 0.0,
+  "success_2.0m": 0.0,
+  "oracle_success_1.5m": 0.125,
+  "spl_1.5m": 0.0,
+  "stopped_by_itself": 0.0,
+  "timeouts": 1.0,
+  "final_dist_median": 2.588,
+  "final_dist_mean": 2.747,
+  "steps_mean": 50.0,
+  "expert_steps_mean": 17.2361,
+  "left_right_flips_per_ep": 0.0,
+  "episodes_with_full_spin": 0.0,
+  "revisited_states_per_ep": 44.1528,
+  "blocked_moves_per_ep": 45.1528,
+  "invalid_outputs_total": 0,
+  "policy_s_per_step": 0.0,
+  "sim_s_per_step": 0.0704,
+  "action_counts": {
+    "MoveAhead": 3600
+  },
+  "success_1.5m_by_room": {
+    "bathroom": "0/18",
+    "bedroom": "0/18",
+    "kitchen": "0/18",
+    "living_room": "0/18"
+  },
+  "success_1.5m_by_template": {
+    "6": "0/26",
+    "7": "0/46"
+  },
+  "start_frame_diff_max": 2.71
+}
