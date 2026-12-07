@@ -1,0 +1,17 @@
+{
+  "episodes": 859,
+  "samples": 15000,
+  "scenes": 118,
+  "splits": {
+    "train": 10984,
+    "val": 1658,
+    "test": 1117,
+    "heldout": 1241
+  },
+  "history": 4,
+  "dimensions": [
+    320,
+    320
+  ],
+  "image_checks": 15000
+}

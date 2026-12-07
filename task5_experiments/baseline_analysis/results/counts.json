@@ -1,0 +1,126 @@
+{
+  "full": {
+    "train": {
+      "scenes": 78,
+      "episodes": 700,
+      "decisions": 12257,
+      "teleports": 5,
+      "actions": {
+        "MoveAhead": 9036,
+        "RotateRight": 1352,
+        "RotateLeft": 1169,
+        "Done": 700
+      }
+    },
+    "val": {
+      "scenes": 16,
+      "episodes": 96,
+      "decisions": 1658,
+      "teleports": 0,
+      "actions": {
+        "RotateLeft": 156,
+        "MoveAhead": 1210,
+        "RotateRight": 196,
+        "Done": 96
+      }
+    },
+    "test": {
+      "scenes": 12,
+      "episodes": 69,
+      "decisions": 1228,
+      "teleports": 5,
+      "actions": {
+        "RotateRight": 143,
+        "MoveAhead": 880,
+        "RotateLeft": 136,
+        "Done": 69
+      }
+    },
+    "heldout": {
+      "scenes": 12,
+      "episodes": 72,
+      "decisions": 1241,
+      "teleports": 0,
+      "actions": {
+        "RotateLeft": 115,
+        "MoveAhead": 924,
+        "RotateRight": 130,
+        "Done": 72
+      }
+    },
+    "all": {
+      "scenes": 118,
+      "episodes": 937,
+      "decisions": 16384,
+      "teleports": 10,
+      "actions": {
+        "MoveAhead": 12050,
+        "RotateRight": 1821,
+        "RotateLeft": 1576,
+        "Done": 937
+      }
+    }
+  },
+  "no_teleport": {
+    "train": {
+      "scenes": 78,
+      "episodes": 695,
+      "decisions": 12170,
+      "teleports": 0,
+      "actions": {
+        "MoveAhead": 8973,
+        "RotateRight": 1340,
+        "RotateLeft": 1162,
+        "Done": 695
+      }
+    },
+    "val": {
+      "scenes": 16,
+      "episodes": 96,
+      "decisions": 1658,
+      "teleports": 0,
+      "actions": {
+        "RotateLeft": 156,
+        "MoveAhead": 1210,
+        "RotateRight": 196,
+        "Done": 96
+      }
+    },
+    "test": {
+      "scenes": 12,
+      "episodes": 64,
+      "decisions": 1117,
+      "teleports": 0,
+      "actions": {
+        "RotateRight": 126,
+        "MoveAhead": 802,
+        "RotateLeft": 125,
+        "Done": 64
+      }
+    },
+    "heldout": {
+      "scenes": 12,
+      "episodes": 72,
+      "decisions": 1241,
+      "teleports": 0,
+      "actions": {
+        "RotateLeft": 115,
+        "MoveAhead": 924,
+        "RotateRight": 130,
+        "Done": 72
+      }
+    },
+    "all": {
+      "scenes": 118,
+      "episodes": 927,
+      "decisions": 16186,
+      "teleports": 0,
+      "actions": {
+        "MoveAhead": 11909,
+        "RotateRight": 1792,
+        "RotateLeft": 1558,
+        "Done": 927
+      }
+    }
+  }
+}

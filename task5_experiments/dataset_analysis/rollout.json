@@ -1,0 +1,16 @@
+{
+  "decisions": 2810,
+  "after_FFFF": 1964,
+  "FFFF_forward": 1904,
+  "FFFF_blocked": 1676,
+  "near_decisions": 609,
+  "near_stop": 15,
+  "after_block": 1774,
+  "after_block_forward": 1688,
+  "after_block_repeat_failure": 1688,
+  "first_block": 51,
+  "first_with_next": 51,
+  "first_repeat_forward": 41,
+  "first_with_three": 50,
+  "moved_within_three": 8
+}

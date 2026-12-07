@@ -1,0 +1,25 @@
+{
+  "clean_states": 10546,
+  "clean_conflicting": 0,
+  "colliders": {
+    "furniture": 82,
+    "other_or_unknown": 80,
+    "wall": 18
+  },
+  "collision": {
+    "unchanged_state": 65,
+    "matched_clean": 65,
+    "conflict_clean": 0,
+    "recovered_forward_3": 172,
+    "near": 39,
+    "terminal_first": 3
+  },
+  "deviation": {
+    "unchanged_state": 0,
+    "matched_clean": 0,
+    "conflict_clean": 0,
+    "recovered_forward_3": 156,
+    "near": 16,
+    "terminal_first": 0
+  }
+}

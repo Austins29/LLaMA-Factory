@@ -1,0 +1,11 @@
+split,condition,n,same_as_local_jpeg,same_as_offline,same_as_closed,valid,changed
+heldout,jpeg,8,8,5,5,8,
+heldout,rgb,8,7,4,6,8,fp30_00004
+heldout,batch8,8,8,5,5,8,
+heldout,merged,8,8,5,5,8,
+heldout,fp32,8,8,5,5,8,
+val,jpeg,16,16,14,,16,
+val,rgb,16,14,16,,16,fp221_00000|fp421_00000
+val,batch8,16,16,14,,16,
+val,merged,16,16,14,,16,
+val,fp32,16,16,14,,16,

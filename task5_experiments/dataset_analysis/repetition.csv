@@ -1,0 +1,3 @@
+run,episodes,steps,adjacent_pairs,same_adjacent,tail_30_forward,forward_attempts,blocked
+base_model,72,3060,2988,2978,60,3048,2727
+finetuned,72,2810,2738,2252,40,2509,1821

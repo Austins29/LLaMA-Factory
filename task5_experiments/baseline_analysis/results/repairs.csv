@@ -1,0 +1,11 @@
+episode_id,scene,split,instruction,goal_object_type,num_move_actions,teleports_used,goal_visible_at_end,num_samples,json
+fp306_00002,FloorPlan306,train,make your way to the chair,Chair,15,1,True,20,episodes/train/fp306_00002.json
+fp306_00003,FloorPlan306,train,walk over to the chair,Chair,19,1,True,26,episodes/train/fp306_00003.json
+fp306_00004,FloorPlan306,train,go to the bed and stop,Bed,10,1,True,14,episodes/train/fp306_00004.json
+fp306_00005,FloorPlan306,train,make your way to the chair,Chair,9,1,True,14,episodes/train/fp306_00005.json
+fp306_00007,FloorPlan306,train,go to the chair,Chair,10,1,True,13,episodes/train/fp306_00007.json
+fp327_00000,FloorPlan327,test,please move to the desk lamp,DeskLamp,13,1,True,19,episodes/test/fp327_00000.json
+fp327_00001,FloorPlan327,test,please move to the desk lamp,DeskLamp,11,1,True,19,episodes/test/fp327_00001.json
+fp327_00002,FloorPlan327,test,please move to the desk lamp,DeskLamp,20,1,True,26,episodes/test/fp327_00002.json
+fp327_00003,FloorPlan327,test,please move to the desk lamp,DeskLamp,16,1,True,23,episodes/test/fp327_00003.json
+fp327_00004,FloorPlan327,test,please move to the desk lamp,DeskLamp,18,1,True,24,episodes/test/fp327_00004.json

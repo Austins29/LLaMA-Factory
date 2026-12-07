@@ -1,0 +1,16 @@
+{
+  "full": {
+    "n": 69,
+    "successes": 69,
+    "blocked": 5,
+    "episodes_with_block": 5,
+    "final_m_mean": 0.7268695652173913
+  },
+  "clean": {
+    "n": 64,
+    "successes": 64,
+    "blocked": 0,
+    "episodes_with_block": 0,
+    "final_m_mean": 0.706078125
+  }
+}

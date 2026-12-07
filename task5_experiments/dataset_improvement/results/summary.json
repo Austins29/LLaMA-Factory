@@ -1,0 +1,106 @@
+{
+  "episodes": 627,
+  "steps": 10984,
+  "scenes": 78,
+  "movement_failures": 0,
+  "after_block": 0,
+  "max_position_error": 0.0,
+  "max_yaw_error": 9.659346687840298e-06,
+  "mean_mae": 2.7753624735979607,
+  "max_mae": 117.7487,
+  "mae_over_10": 447,
+  "first_range": {
+    "F": 554,
+    "R": 34,
+    "L": 33,
+    "D": 6
+  },
+  "first_visible_range": {
+    "F": 572,
+    "R": 18,
+    "L": 27,
+    "D": 10
+  },
+  "changes_vs_static": 0,
+  "left_range": 13,
+  "near": 3882,
+  "near_visible": 3093,
+  "near_invisible": 789,
+  "boundary": 2052,
+  "FFFF": {
+    "F": 2626,
+    "R": 421,
+    "L": 353,
+    "D": 176
+  },
+  "blocked_turn_candidates": 804,
+  "branches": 336,
+  "intervention_scenes": 78,
+  "styles": {
+    "missed_turn": 141,
+    "wrong_L": 25,
+    "wrong_R": 26,
+    "early": 28,
+    "detour": 28,
+    "near": 39,
+    "skip_L": 24,
+    "skip_R": 25
+  },
+  "injected_failures": 425,
+  "initial_pose_rejections": 11,
+  "prefix_branches": 1,
+  "prefix_probes": 4,
+  "rejected": {},
+  "by_kind": {
+    "collision": {
+      "episodes": 180,
+      "steps": 1831,
+      "scenes": 78,
+      "first": {
+        "L": 54,
+        "R": 123,
+        "D": 3
+      },
+      "repeats": {
+        "2": 59,
+        "4": 62,
+        "1": 59
+      }
+    },
+    "deviation": {
+      "episodes": 156,
+      "steps": 1571,
+      "scenes": 78,
+      "first": {
+        "L": 86,
+        "R": 67,
+        "F": 3
+      },
+      "repeats": {
+        "1": 128,
+        "2": 14,
+        "3": 14
+      }
+    }
+  },
+  "probes": {
+    "boundary": {
+      "n": 234,
+      "has_pixels": 201,
+      "substantial": 174,
+      "distractor": 125
+    },
+    "far": {
+      "n": 234,
+      "has_pixels": 184,
+      "substantial": 144,
+      "distractor": 137
+    },
+    "terminal": {
+      "n": 78,
+      "has_pixels": 78,
+      "substantial": 74,
+      "distractor": 23
+    }
+  }
+}
