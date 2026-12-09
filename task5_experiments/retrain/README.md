@@ -1,57 +1,89 @@
-# Task 5 停止决策重训交接
+# Task 5 training guide: when should the agent stop?
 
-目标是在相同训练预算下，检验把停止标签移到「目标首次进入 1.5 米且可见」的位置，能否提高留出场景的成功停止条数。每条训练记录包含一张 RGB 图、语言目标、最多四步动作历史和一个专家动作。每组都从同一个 Qwen3-VL-2B-Instruct 基座训练独立 LoRA。
+Does labeling the first step where the target is visible and within 1.5 m as `Done` help the agent stop successfully on more held-out routes? The main comparison is `A_match_M5` versus `M5`. Each run starts from the same Qwen3-VL-2B-Instruct base model and trains its own LoRA adapter.
 
-## 下载和解压
+## Get the training data
 
-用具有仓库读取权限的 GitHub 账号打开 [Task 5 训练包发布页](https://github.com/Portland-Beast/ECE498eai_final/releases/tag/task5-retrain-v1)，在 Assets 中下载 `Task5_training.zip` 和 `SHA256SUMS.txt`。两个文件放在同一个目录。在 Linux 上运行 `sha256sum -c SHA256SUMS.txt`，在 PowerShell 中运行 `Get-FileHash Task5_training.zip -Algorithm SHA256` 并与清单核对。校验通过后解压，进入包含 `task5_experiments` 和 `task3_train` 的 `Task5_training` 目录。
+Sign in with a GitHub account that has access to the repository. Download `Task5_training.zip` and `SHA256SUMS.txt` from the [Task 5 release](https://github.com/Portland-Beast/ECE498eai_final/releases/tag/task5-retrain-v1). Save both files in the same directory.
 
-如果训练机已检出包含本指南的 `task5-experiments` 分支，也可以直接在仓库根目录执行下方命令。两种入口使用相同的训练配置和样本清单。
+On Linux, run `sha256sum -c SHA256SUMS.txt`. In PowerShell, run `Get-FileHash Task5_training.zip -Algorithm SHA256` and compare the hash with the value in `SHA256SUMS.txt`. After verifying the download, extract the ZIP and open the `Task5_training` directory containing `task5_experiments` and `task3_train`.
 
-## 在训练机执行
+If you already have the full repository, you can run the same commands from the root of the `task5-experiments` branch. The ZIP includes the manifests and images. The repository entry point rebuilds them from the original data if the dataset directory is missing.
 
-使用之前跑通 Task 3 的单卡 BF16 CUDA 环境，先激活它，确认当前环境有 Pillow、PyTorch 和支持 qwen3_vl_nothink 的 LLaMA-Factory。原 Task 3 Windows 默认环境可在 PowerShell 中运行以下命令激活。
+## Run training and validation
+
+Activate the single-GPU CUDA environment used for Task 3. It needs a BF16-capable GPU, Pillow, PyTorch, and a LLaMA-Factory installation that supports the `qwen3_vl_nothink` template. The base model must be cached locally or accessible through Hugging Face. On a multi-GPU machine, set `CUDA_VISIBLE_DEVICES` to expose one GPU.
+
+For the default Task 3 environment on Windows, activate it in PowerShell:
 
 ```powershell
 & "$HOME\llamafactory\.venv\Scripts\Activate.ps1"
 ```
 
-在完整仓库或解压后的 Task5_training 根目录执行以下命令。首次使用基座需要模型缓存或访问 Hugging Face。解压包已经包含清单和图像，完整仓库会在缺少 dataset 时从仓库内的原始数据重建。训练机有多张卡时，请先设置 CUDA_VISIBLE_DEVICES 只暴露一张卡。
+To check the data without starting training, run:
 
 ```sh
 python task5_experiments/retrain/run.py check
+```
+
+To check the data, train all three adapters, and score each one on the shared validation set, run:
+
+```sh
 python task5_experiments/retrain/run.py run
 ```
 
-默认依次训练 A_match_M5、M5、M0，每组自动生成验证预测并评分。若只获批两组 GPU 预算，用下面一条替代第二条命令。以后可用同一个入口加 `--models M0` 单独补全。
+The default order is `A_match_M5`, `M5`, then `M0`. If GPU time covers only two runs, prioritize the matched comparison:
 
 ```sh
 python task5_experiments/retrain/run.py run --models A_match_M5 M5
 ```
 
-| 训练组 | MoveAhead | RotateLeft | RotateRight | Done | 总决策数 |
+You can run the full-data reference later with `--models M0`.
+
+## What each run measures
+
+Each training decision pairs an RGB image, a language goal, and up to four previous actions with the expert's next action.
+
+| Run | MoveAhead | RotateLeft | RotateRight | Done | Training decisions |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| A_match_M5 · 原终点等量对照 | 5774 | 755 | 872 | 451 | 7852 |
-| M5 · 首次达标且可见 | 5645 | 678 | 902 | 627 | 7852 |
-| M0 · 全量原终点 | 8088 | 1049 | 1220 | 627 | 10984 |
+| A_match_M5 – original endpoints, matched sample count | 5,774 | 755 | 872 | 451 | 7,852 |
+| M5 – first visible target within stopping distance | 5,645 | 678 | 902 | 627 | 7,852 |
+| M0 – original endpoints, full trajectories | 8,088 | 1,049 | 1,220 | 627 | 10,984 |
 
-M5 提前结束轨迹，保留 627 个终点。A_match_M5 照原终点规则抽取等量决策，因此停止样本比例和路线构成仍有差异。三组共享 1,658 条验证决策。固定 320×320、历史最多 4 步、rank 16、alpha 32、dropout 0.05、学习率 2e-4、两轮、种子 42，单卡每批 4、梯度累积 4。视觉塔与多模态投影层冻结。六份原始 YAML 位于 training_configs。
+M5 ends each trajectory at the first qualifying step and retains all 627 stop labels. A_match_M5 samples the same number of decisions using the original endpoints. The two runs match in size, while their stop-label frequencies and route composition differ. All three use the same 1,658 validation decisions.
 
-## 交回哪些文件
+The six YAML files in `task5_experiments/training_configs/` specify training and prediction. Training uses 320 × 320 images, up to four previous actions, LoRA rank 16, alpha 32, dropout 0.05, learning rate 2e-4, two epochs, and seed 42. The per-device batch size is 4 with four gradient accumulation steps. The vision tower and multimodal projector stay frozen.
 
-- 每组交回 task5_experiments/outputs/组名 下的最终 adapter_model.safetensors、adapter_config.json、train_results.json、trainer_state.json，以及 predict_val 内的 generated_predictions.jsonl 和 accuracy.json。
-- 同时交回 task5_experiments/runs/retrain/组名。这里记录训练与预测的控制台日志、耗时、软件版本、配置摘要和每秒显存采样。显存是整张卡的占用。没有 nvidia-smi 时显存项为空。
-- 脚本会跳过已生成完成记录且产物齐全的阶段。中断后若看到非空输出目录提示，请先保留日志并移走提示的目录，再重新运行对应组。训练阶段会从基座重新开始。
-- 评估方收到 adapter 后，在含原始场景数据和 AI2-THOR 的完整仓库中进入 task5_experiments，逐组运行下列命令，将组名同时替换到 adapter 与 out。heldout 使用已冻结的全部 72 个起点。保存路线级结果，按相同起点比较新增成功与丢失成功，同时统计进入范围、过早停止、到达后漏停与重复动作。验证准确率只能回答单步动作是否匹配专家。
+## Return the results
+
+For each run, return the following files under `task5_experiments/`:
+
+| Location | Files to return |
+| --- | --- |
+| `outputs/<run>/` | `adapter_model.safetensors`, `adapter_config.json`, `train_results.json`, `trainer_state.json` |
+| `outputs/<run>/predict_val/` | `generated_predictions.jsonl` and `accuracy.json` |
+| `runs/retrain/<run>/` | The entire directory, including logs, elapsed times, software versions, configuration hashes, and GPU memory samples |
+
+GPU memory is sampled once per second across the whole device. When `nvidia-smi` is unavailable, the peak-memory field is empty.
+
+If a run is interrupted, rerun the command for that model. The launcher skips stages that have a completion record and all expected outputs. If it reports an incomplete output directory, save the logs and move the indicated directory aside before retrying. Restarting an incomplete training stage initializes a fresh adapter from the base model.
+
+## Evaluate on the 72 held-out routes
+
+The evaluation teammate needs the full repository, the original scene data, AI2-THOR, and the returned adapters. From `task5_experiments/`, run the following command for each adapter, changing both `--adapter` and `--out` to match the run:
 
 ```sh
 python evaluation/closed_loop.py --policy model --split heldout --adapter outputs/M5 --out runs/heldout_M5 --image-side 320 --history 4 --max-steps 50 --dtype bfloat16 --no-video
 ```
 
-## 重建交接包
+Validation accuracy measures agreement with the expert on individual decisions. For closed-loop evaluation, report successful stops across the same 72 starting points. Pair routes by starting point and record successes gained and lost relative to A_match_M5. Also count routes that reach stopping distance, early stops, missed stops after reaching the target, and repeated actions.
 
-维护者可从完整仓库根目录运行以下命令，生成可直接发给训练同学的 ZIP。三组共用同一份图像，包内包含验证集、评分脚本和留出路线 ID。模拟器与基座权重由各自的运行环境提供。
+## Rebuild the training ZIP
+
+From the full repository root, run:
 
 ```sh
 python task5_experiments/retrain/package.py Task5_training.zip
 ```
+
+The ZIP includes one shared copy of the images, the training and validation manifests, the scoring script, and the held-out route IDs. The training and evaluation machines supply the base model weights and simulator, respectively.
