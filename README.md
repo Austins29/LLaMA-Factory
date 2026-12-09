@@ -1,5 +1,7 @@
 # Embodied VLN Agent via Supervised Fine-Tuning of a Compact VLM
 
+[Task 5 · 停止决策重训：训练样本、启动命令与组员交付要求](task5_experiments/retrain/README.md)
+
 **ECE498eai · Final project** · [Project brief](task.txt) · [Team roles](roles.txt) · [Training results](task3_train/RESULTS.md) · [Closed-loop results](task4_eval/runs/comparison.md) · [Task 5 experiments](task5_experiments/README.md)
 
 Can a compact vision-language model navigate to a requested object and decide when to stop? We train **Qwen3-VL-2B-Instruct** on demonstrations from a shortest-path expert in AI2-THOR. At each decision the model receives a single RGB view, a language goal such as “walk over to the sofa,” and a bounded history of actions. It returns one of four actions.

@@ -1,5 +1,7 @@
 # Task 5 · Navigation experiments
 
+[Task 5 · 停止决策重训：训练样本、启动命令与组员交付要求](retrain/README.md)
+
 [Project overview](../README.md) · [Findings and limitations](RESULTS.md) · [Interactive trajectory report](reports/experiments.html) · [Experiment counts](dataset_improvement/results/variants.csv)
 
 We investigate two questions raised by the original LoRA rollouts. Can an agent recover after a failed move or a wrong turn? Can it learn to stop when the target is close enough? The repository contains the recorded evidence, alternative supervision and training configurations. **Training and closed-loop comparison of the new adapters are pending.**
