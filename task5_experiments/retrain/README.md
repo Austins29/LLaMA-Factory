@@ -2,6 +2,12 @@
 
 目标是在相同训练预算下，检验把停止标签移到「目标首次进入 1.5 米且可见」的位置，能否提高留出场景的成功停止条数。每条训练记录包含一张 RGB 图、语言目标、最多四步动作历史和一个专家动作。每组都从同一个 Qwen3-VL-2B-Instruct 基座训练独立 LoRA。
 
+## 下载和解压
+
+用具有仓库读取权限的 GitHub 账号打开 [Task 5 训练包发布页](https://github.com/Portland-Beast/ECE498eai_final/releases/tag/task5-retrain-v1)，在 Assets 中下载 `Task5_training.zip` 和 `SHA256SUMS.txt`。两个文件放在同一个目录。在 Linux 上运行 `sha256sum -c SHA256SUMS.txt`，在 PowerShell 中运行 `Get-FileHash Task5_training.zip -Algorithm SHA256` 并与清单核对。校验通过后解压，进入包含 `task5_experiments` 和 `task3_train` 的 `Task5_training` 目录。
+
+如果训练机已检出包含本指南的 `task5-experiments` 分支，也可以直接在仓库根目录执行下方命令。两种入口使用相同的训练配置和样本清单。
+
 ## 在训练机执行
 
 使用之前跑通 Task 3 的单卡 BF16 CUDA 环境，先激活它，确认当前环境有 Pillow、PyTorch 和支持 qwen3_vl_nothink 的 LLaMA-Factory。原 Task 3 Windows 默认环境可在 PowerShell 中运行以下命令激活。
