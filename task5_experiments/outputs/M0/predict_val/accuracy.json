@@ -1,0 +1,48 @@
+{
+  "file": "C:\\Users\\austi\\LLaMA-Factory\\task5_experiments\\outputs\\M0\\predict_val\\generated_predictions.jsonl",
+  "samples": 1658,
+  "accuracy": 0.7485,
+  "invalid_rate": 0.0,
+  "per_class_recall": {
+    "MoveAhead": {
+      "n": 1210,
+      "recall": 0.8694
+    },
+    "RotateLeft": {
+      "n": 156,
+      "recall": 0.3526
+    },
+    "RotateRight": {
+      "n": 196,
+      "recall": 0.4388
+    },
+    "Done": {
+      "n": 96,
+      "recall": 0.5
+    }
+  },
+  "predicted_distribution": {
+    "RotateLeft": 146,
+    "MoveAhead": 1249,
+    "RotateRight": 180,
+    "Done": 83
+  },
+  "confusion": {
+    "Done->Done": 48,
+    "Done->MoveAhead": 40,
+    "Done->RotateLeft": 1,
+    "Done->RotateRight": 7,
+    "MoveAhead->Done": 27,
+    "MoveAhead->MoveAhead": 1052,
+    "MoveAhead->RotateLeft": 69,
+    "MoveAhead->RotateRight": 62,
+    "RotateLeft->Done": 3,
+    "RotateLeft->MoveAhead": 73,
+    "RotateLeft->RotateLeft": 55,
+    "RotateLeft->RotateRight": 25,
+    "RotateRight->Done": 5,
+    "RotateRight->MoveAhead": 84,
+    "RotateRight->RotateLeft": 21,
+    "RotateRight->RotateRight": 86
+  }
+}

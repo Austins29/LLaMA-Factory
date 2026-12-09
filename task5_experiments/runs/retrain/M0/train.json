@@ -1,0 +1,14 @@
+{
+  "seconds": 2710.64,
+  "peak_device_memory_MiB": {
+    "0": 7180
+  },
+  "python": "3.13.14",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.17.0",
+    "peft": "0.18.1",
+    "llamafactory": "0.9.6.dev0"
+  },
+  "config_sha256": "277caa7cd383fcb6b239d442dd8d59d6c02ab7da5cbcd8ae7f1fb3e49f6f8f5c"
+}

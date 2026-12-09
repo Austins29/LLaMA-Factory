@@ -1,0 +1,708 @@
+[INFO|2026-12-09 15:32:53] llamafactory.hparams.parser:693 >> Process rank: 0, world size: 1, device: cuda:0, distributed training: False, compute dtype: torch.bfloat16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[INFO|configuration_utils.py:853] 2026-12-09 15:32:56,587 >> loading configuration file config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\config.json
+[INFO|configuration_utils.py:929] 2026-12-09 15:32:56,599 >> Model config Qwen3VLConfig {
+  "architectures": [
+    "Qwen3VLForConditionalGeneration"
+  ],
+  "image_token_id": 151655,
+  "model_type": "qwen3_vl",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 6144,
+    "max_position_embeddings": 262144,
+    "model_type": "qwen3_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "pad_token_id": null,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "mrope_interleaved": true,
+      "mrope_section": [
+        24,
+        20,
+        20
+      ],
+      "rope_theta": 5000000,
+      "rope_type": "default"
+    },
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "vocab_size": 151936
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.17.0",
+  "video_token_id": 151656,
+  "vision_config": {
+    "deepstack_visual_indexes": [
+      5,
+      11,
+      17
+    ],
+    "depth": 24,
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_size": 1024,
+    "in_channels": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 4096,
+    "model_type": "qwen3_vl_vision",
+    "num_heads": 16,
+    "num_position_embeddings": 2304,
+    "out_hidden_size": 2048,
+    "patch_size": 16,
+    "rope_parameters": {
+      "rope_theta": 10000.0,
+      "rope_type": "axial"
+    },
+    "spatial_merge_size": 2,
+    "temporal_patch_size": 2
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652
+}
+
+[INFO|image_processing_base.py:344] 2026-12-09 15:33:01,091 >> loading configuration file preprocessor_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\preprocessor_config.json
+[INFO|processing_utils.py:1432] 2026-12-09 15:33:03,597 >> loading configuration file processor_config.json from cache at None
+[INFO|image_processing_base.py:344] 2026-12-09 15:33:05,411 >> loading configuration file preprocessor_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\preprocessor_config.json
+[WARNING|logging.py:340] 2026-12-09 15:33:05,411 >> The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[INFO|image_processing_base.py:344] 2026-12-09 15:33:06,477 >> loading configuration file preprocessor_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\preprocessor_config.json
+[INFO|image_processing_base.py:385] 2026-12-09 15:33:06,477 >> Image processor Qwen2VLImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "merge_size": 2,
+  "patch_size": 16,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "longest_edge": 16777216,
+    "shortest_edge": 65536
+  },
+  "temporal_patch_size": 2
+}
+
+[INFO|configuration_utils.py:853] 2026-12-09 15:33:07,123 >> loading configuration file config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\config.json
+[INFO|configuration_utils.py:929] 2026-12-09 15:33:07,130 >> Model config Qwen3VLConfig {
+  "architectures": [
+    "Qwen3VLForConditionalGeneration"
+  ],
+  "image_token_id": 151655,
+  "model_type": "qwen3_vl",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 6144,
+    "max_position_embeddings": 262144,
+    "model_type": "qwen3_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "pad_token_id": null,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "mrope_interleaved": true,
+      "mrope_section": [
+        24,
+        20,
+        20
+      ],
+      "rope_theta": 5000000,
+      "rope_type": "default"
+    },
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "vocab_size": 151936
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.17.0",
+  "video_token_id": 151656,
+  "vision_config": {
+    "deepstack_visual_indexes": [
+      5,
+      11,
+      17
+    ],
+    "depth": 24,
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_size": 1024,
+    "in_channels": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 4096,
+    "model_type": "qwen3_vl_vision",
+    "num_heads": 16,
+    "num_position_embeddings": 2304,
+    "out_hidden_size": 2048,
+    "patch_size": 16,
+    "rope_parameters": {
+      "rope_theta": 10000.0,
+      "rope_type": "axial"
+    },
+    "spatial_merge_size": 2,
+    "temporal_patch_size": 2
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652
+}
+
+[INFO|video_processing_utils.py:614] 2026-12-09 15:33:12,337 >> loading configuration file video_preprocessor_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\video_preprocessor_config.json
+[INFO|video_processing_utils.py:614] 2026-12-09 15:33:13,993 >> loading configuration file video_preprocessor_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\video_preprocessor_config.json
+[INFO|video_processing_utils.py:655] 2026-12-09 15:33:13,993 >> Video processor Qwen3VLVideoProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": true,
+  "fps": 2,
+  "image_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "image_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "max_frames": 768,
+  "max_video_tokens": 768,
+  "merge_size": 2,
+  "min_frames": 4,
+  "patch_size": 16,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "size": {
+    "longest_edge": 25165824,
+    "shortest_edge": 4096
+  },
+  "temporal_patch_size": 2,
+  "video_processor_type": "Qwen3VLVideoProcessor"
+}
+
+[INFO|processing_utils.py:1507] 2026-12-09 15:33:13,994 >> Processor Qwen3VLProcessor:
+- image_processor: Qwen2VLImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "merge_size": 2,
+  "patch_size": 16,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "longest_edge": 16777216,
+    "shortest_edge": 65536
+  },
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2Tokenizer(name_or_path='Qwen/Qwen3-VL-2B-Instruct', vocab_size=151643, model_max_length=262144, padding_side='right', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>'}, added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|object_ref_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|object_ref_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|box_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151657: AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151658: AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151659: AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151660: AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151661: AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151662: AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151663: AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151664: AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151665: AddedToken("<tool_response>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151666: AddedToken("</tool_response>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151667: AddedToken("<think>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151668: AddedToken("</think>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+})
+- video_processor: Qwen3VLVideoProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": true,
+  "fps": 2,
+  "image_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "image_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "max_frames": 768,
+  "max_video_tokens": 768,
+  "merge_size": 2,
+  "min_frames": 4,
+  "patch_size": 16,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "size": {
+    "longest_edge": 25165824,
+    "shortest_edge": 4096
+  },
+  "temporal_patch_size": 2,
+  "video_processor_type": "Qwen3VLVideoProcessor"
+}
+
+
+{
+  "image_processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_processor_type": "Qwen2VLImageProcessor",
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "merge_size": 2,
+    "patch_size": 16,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "longest_edge": 16777216,
+      "shortest_edge": 65536
+    },
+    "temporal_patch_size": 2
+  },
+  "processor_class": "Qwen3VLProcessor",
+  "video_processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "do_sample_frames": true,
+    "fps": 2,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "max_frames": 768,
+    "max_video_tokens": 768,
+    "merge_size": 2,
+    "min_frames": 4,
+    "patch_size": 16,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "return_metadata": false,
+    "size": {
+      "longest_edge": 25165824,
+      "shortest_edge": 4096
+    },
+    "temporal_patch_size": 2,
+    "video_processor_type": "Qwen3VLVideoProcessor"
+  }
+}
+
+[INFO|2026-12-09 15:33:14] llamafactory.data.loader:144 >> Loading dataset val.jsonl...
+[INFO|configuration_utils.py:853] 2026-12-09 15:33:17,169 >> loading configuration file config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\config.json
+[INFO|configuration_utils.py:929] 2026-12-09 15:33:17,176 >> Model config Qwen3VLConfig {
+  "architectures": [
+    "Qwen3VLForConditionalGeneration"
+  ],
+  "image_token_id": 151655,
+  "model_type": "qwen3_vl",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 6144,
+    "max_position_embeddings": 262144,
+    "model_type": "qwen3_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "pad_token_id": null,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "mrope_interleaved": true,
+      "mrope_section": [
+        24,
+        20,
+        20
+      ],
+      "rope_theta": 5000000,
+      "rope_type": "default"
+    },
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "vocab_size": 151936
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.17.0",
+  "video_token_id": 151656,
+  "vision_config": {
+    "deepstack_visual_indexes": [
+      5,
+      11,
+      17
+    ],
+    "depth": 24,
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_size": 1024,
+    "in_channels": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 4096,
+    "model_type": "qwen3_vl_vision",
+    "num_heads": 16,
+    "num_position_embeddings": 2304,
+    "out_hidden_size": 2048,
+    "patch_size": 16,
+    "rope_parameters": {
+      "rope_theta": 10000.0,
+      "rope_type": "axial"
+    },
+    "spatial_merge_size": 2,
+    "temporal_patch_size": 2
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652
+}
+
+eval example:
+input_ids:
+[151644, 872, 198, 151652, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151653, 198, 39992, 25, 4486, 3271, 311, 279, 18010, 198, 25140, 6168, 320, 337, 4979, 1156, 1648, 6857, 198, 24051, 6896, 825, 1917, 25, 14561, 87962, 11, 49720, 5415, 11, 49720, 5979, 11, 27357, 13, 17841, 448, 279, 1917, 1172, 13, 151645, 198, 151644, 77091, 198]
+inputs:
+<|im_start|>user
+<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|vision_end|>
+Goal: please move to the desk
+Recent actions (oldest first): none
+Choose exactly one action: MoveAhead, RotateLeft, RotateRight, Done. Reply with the action only.<|im_end|>
+<|im_start|>assistant
+
+label_ids:
+[34540, 5415, 151645, 198]
+labels:
+RotateLeft<|im_end|>
+
+[INFO|2026-12-09 15:33:17] llamafactory.model.model_utils.kv_cache:144 >> KV cache is enabled for faster generation.
+[INFO|modeling_utils.py:768] 2026-12-09 15:33:18,180 >> loading weights file model.safetensors from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\model.safetensors
+[INFO|modeling_utils.py:852] 2026-12-09 15:33:18,183 >> Since the `dtype` attribute can't be found in model's config object, will use dtype=torch.bfloat16 as derived from model's weights
+[INFO|configuration_utils.py:1149] 2026-12-09 15:33:18,184 >> Generate config GenerationConfig {
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "use_cache": true
+}
+
+Loading weights:   0%|          | 0/625 [00:00<?, ?it/s]Loading weights:   3%|3         | 21/625 [00:00<00:03, 192.16it/s]Loading weights:   7%|6         | 41/625 [00:00<00:03, 175.50it/s]Loading weights:  10%|#         | 63/625 [00:00<00:03, 171.28it/s]Loading weights:  14%|#4        | 89/625 [00:00<00:02, 191.55it/s]Loading weights:  17%|#7        | 109/625 [00:00<00:02, 185.48it/s]Loading weights:  21%|##        | 130/625 [00:00<00:02, 181.79it/s]Loading weights:  24%|##4       | 151/625 [00:00<00:02, 187.32it/s]Loading weights:  27%|##7       | 170/625 [00:00<00:02, 185.76it/s]Loading weights:  31%|###       | 192/625 [00:01<00:02, 191.56it/s]Loading weights:  34%|###3      | 212/625 [00:01<00:02, 192.67it/s]Loading weights:  37%|###7      | 232/625 [00:01<00:02, 188.37it/s]Loading weights:  41%|####      | 254/625 [00:01<00:01, 193.99it/s]Loading weights:  44%|####3     | 274/625 [00:01<00:01, 195.24it/s]Loading weights:  47%|####7     | 294/625 [00:01<00:01, 192.89it/s]Loading weights:  60%|#####9    | 372/625 [00:01<00:00, 359.28it/s]Loading weights:  73%|#######2  | 454/625 [00:01<00:00, 489.95it/s]Loading weights:  86%|########5 | 537/625 [00:01<00:00, 574.44it/s]Loading weights:  96%|#########6| 602/625 [00:01<00:00, 580.12it/s]Loading weights: 100%|##########| 625/625 [00:02<00:00, 304.14it/s]
+[INFO|configuration_utils.py:1102] 2026-12-09 15:33:22,098 >> loading configuration file generation_config.json from cache at C:\Users\austi\.cache\huggingface\hub\models--Qwen--Qwen3-VL-2B-Instruct\snapshots\89644892e4d85e24eaac8bacfd4f463576704203\generation_config.json
+[INFO|configuration_utils.py:1149] 2026-12-09 15:33:22,098 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.0,
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8
+}
+
+[INFO|2026-12-09 15:33:22] llamafactory.model.model_utils.attention:144 >> Using torch SDPA for faster training and inference.
+[INFO|2026-12-09 15:33:23] llamafactory.model.adapter:144 >> Merged 1 adapter(s).
+[INFO|2026-12-09 15:33:23] llamafactory.model.adapter:144 >> Loaded adapter(s): outputs/M5
+[INFO|2026-12-09 15:33:23] llamafactory.model.loader:144 >> all params: 2,127,532,032
+[WARNING|2026-12-09 15:33:23] llamafactory.train.sft.workflow:155 >> Batch generation can be very slow. Consider using `scripts/vllm_infer.py` instead.
+[INFO|trainer.py:2840] 2026-12-09 15:33:23,352 >> 
+***** Running Prediction *****
+[INFO|trainer.py:2842] 2026-12-09 15:33:23,352 >>   Num examples = 1658
+[INFO|trainer.py:2845] 2026-12-09 15:33:23,353 >>   Batch size = 8
+[WARNING|logging.py:340] 2026-12-09 15:33:23,496 >> The following generation flags are not valid and may be ignored: ['temperature', 'top_p'].
+[INFO|logging.py:355] 2026-12-09 15:33:23,496 >> - `temperature`: `do_sample` is not set to `True`. However, `temperature` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+- `top_p`: `do_sample` is not set to `True`. However, `top_p` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+If you're using a pretrained model, note that some of these attributes may be set through the model's `generation_config.json` file.
+  0%|          | 0/208 [00:00<?, ?it/s][WARNING|utils.py:1857] 2026-12-09 15:33:25,495 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  1%|          | 2/208 [00:00<00:39,  5.28it/s][WARNING|utils.py:1857] 2026-12-09 15:33:25,873 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  1%|1         | 3/208 [00:00<00:46,  4.40it/s][WARNING|utils.py:1857] 2026-12-09 15:33:26,148 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  2%|1         | 4/208 [00:00<00:50,  4.03it/s][WARNING|utils.py:1857] 2026-12-09 15:33:26,435 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  2%|2         | 5/208 [00:01<00:52,  3.85it/s][WARNING|utils.py:1857] 2026-12-09 15:33:26,718 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  3%|2         | 6/208 [00:01<00:55,  3.65it/s][WARNING|utils.py:1857] 2026-12-09 15:33:27,020 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  3%|3         | 7/208 [00:01<00:55,  3.62it/s][WARNING|utils.py:1857] 2026-12-09 15:33:27,301 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  4%|3         | 8/208 [00:02<00:54,  3.66it/s][WARNING|utils.py:1857] 2026-12-09 15:33:27,565 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  4%|4         | 9/208 [00:02<00:53,  3.70it/s][WARNING|utils.py:1857] 2026-12-09 15:33:27,828 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  5%|4         | 10/208 [00:02<00:54,  3.61it/s][WARNING|utils.py:1857] 2026-12-09 15:33:28,122 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  5%|5         | 11/208 [00:02<00:54,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:33:28,405 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  6%|5         | 12/208 [00:03<00:54,  3.57it/s][WARNING|utils.py:1857] 2026-12-09 15:33:28,688 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  6%|6         | 13/208 [00:03<00:56,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:29,001 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  7%|6         | 14/208 [00:03<00:55,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:29,278 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  7%|7         | 15/208 [00:04<00:55,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:29,566 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  8%|7         | 16/208 [00:04<00:55,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:29,853 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  8%|8         | 17/208 [00:04<00:54,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:30,128 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  9%|8         | 18/208 [00:04<00:53,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:30,412 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  9%|9         | 19/208 [00:05<00:53,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:30,702 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 10%|9         | 20/208 [00:05<00:54,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:31,003 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 10%|#         | 21/208 [00:05<00:53,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:31,272 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 11%|#         | 22/208 [00:06<00:51,  3.59it/s][WARNING|utils.py:1857] 2026-12-09 15:33:31,534 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 11%|#1        | 23/208 [00:06<00:51,  3.57it/s][WARNING|utils.py:1857] 2026-12-09 15:33:31,823 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 12%|#1        | 24/208 [00:06<00:52,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:32,125 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 12%|#2        | 25/208 [00:06<00:52,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:32,412 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 12%|#2        | 26/208 [00:07<00:52,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:32,692 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 13%|#2        | 27/208 [00:07<00:50,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:33:32,954 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 13%|#3        | 28/208 [00:07<00:50,  3.59it/s][WARNING|utils.py:1857] 2026-12-09 15:33:33,235 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 14%|#3        | 29/208 [00:08<00:51,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:33,543 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 14%|#4        | 30/208 [00:08<00:51,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:33,826 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 15%|#4        | 31/208 [00:08<00:50,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:34,107 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 15%|#5        | 32/208 [00:08<00:50,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:34,394 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 16%|#5        | 33/208 [00:09<00:50,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:33:34,698 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 16%|#6        | 34/208 [00:09<00:51,  3.41it/s][WARNING|utils.py:1857] 2026-12-09 15:33:34,997 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 17%|#6        | 35/208 [00:09<00:51,  3.38it/s][WARNING|utils.py:1857] 2026-12-09 15:33:35,299 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 17%|#7        | 36/208 [00:10<00:50,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:33:35,578 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 18%|#7        | 37/208 [00:10<00:51,  3.33it/s][WARNING|utils.py:1857] 2026-12-09 15:33:35,901 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 18%|#8        | 38/208 [00:10<00:49,  3.42it/s][WARNING|utils.py:1857] 2026-12-09 15:33:36,172 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 19%|#8        | 39/208 [00:10<00:48,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:36,457 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 19%|#9        | 40/208 [00:11<00:48,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:33:36,751 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 20%|#9        | 41/208 [00:11<00:48,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:33:37,033 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 20%|##        | 42/208 [00:11<00:48,  3.41it/s][WARNING|utils.py:1857] 2026-12-09 15:33:37,339 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 21%|##        | 43/208 [00:12<00:47,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:37,622 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 21%|##1       | 44/208 [00:12<00:46,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:37,882 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 22%|##1       | 45/208 [00:12<00:45,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:38,162 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 22%|##2       | 46/208 [00:12<00:46,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:38,468 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 23%|##2       | 47/208 [00:13<00:46,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:38,752 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 23%|##3       | 48/208 [00:13<00:45,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:39,026 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 24%|##3       | 49/208 [00:13<00:44,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:39,308 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 24%|##4       | 50/208 [00:14<00:45,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:33:39,608 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 25%|##4       | 51/208 [00:14<00:44,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:39,875 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 25%|##5       | 52/208 [00:14<00:44,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:40,159 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 25%|##5       | 53/208 [00:14<00:44,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:40,462 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 26%|##5       | 54/208 [00:15<00:44,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:40,749 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 26%|##6       | 55/208 [00:15<00:43,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:41,028 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 27%|##6       | 56/208 [00:15<00:42,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:41,301 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 27%|##7       | 57/208 [00:16<00:43,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:41,612 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 28%|##7       | 58/208 [00:16<00:43,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:41,901 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 28%|##8       | 59/208 [00:16<00:42,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:33:42,187 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 29%|##8       | 60/208 [00:16<00:42,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:42,466 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 29%|##9       | 61/208 [00:17<00:41,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:42,749 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 30%|##9       | 62/208 [00:17<00:41,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:43,030 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 30%|###       | 63/208 [00:17<00:41,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:43,314 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 31%|###       | 64/208 [00:18<00:41,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:43,614 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 31%|###1      | 65/208 [00:18<00:40,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:43,897 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 32%|###1      | 66/208 [00:18<00:41,  3.44it/s][WARNING|utils.py:1857] 2026-12-09 15:33:44,199 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 32%|###2      | 67/208 [00:18<00:40,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:44,482 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 33%|###2      | 68/208 [00:19<00:40,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:33:44,782 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 33%|###3      | 69/208 [00:19<00:39,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:45,056 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 34%|###3      | 70/208 [00:19<00:39,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:45,344 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 34%|###4      | 71/208 [00:20<00:39,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:45,630 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 35%|###4      | 72/208 [00:20<00:39,  3.42it/s][WARNING|utils.py:1857] 2026-12-09 15:33:45,929 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 35%|###5      | 73/208 [00:20<00:38,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:33:46,211 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 36%|###5      | 74/208 [00:21<00:38,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:46,492 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 36%|###6      | 75/208 [00:21<00:38,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:46,773 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 37%|###6      | 76/208 [00:21<00:37,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:47,055 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 37%|###7      | 77/208 [00:21<00:37,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:47,355 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 38%|###7      | 78/208 [00:22<00:36,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:47,627 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 38%|###7      | 79/208 [00:22<00:36,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:47,901 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 38%|###8      | 80/208 [00:22<00:35,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:48,182 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 39%|###8      | 81/208 [00:22<00:35,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:48,466 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 39%|###9      | 82/208 [00:23<00:36,  3.46it/s][WARNING|utils.py:1857] 2026-12-09 15:33:48,774 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 40%|###9      | 83/208 [00:23<00:35,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:49,055 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 40%|####      | 84/208 [00:23<00:36,  3.39it/s][WARNING|utils.py:1857] 2026-12-09 15:33:49,369 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 41%|####      | 85/208 [00:24<00:35,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:49,634 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 41%|####1     | 86/208 [00:24<00:34,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:49,916 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 42%|####1     | 87/208 [00:24<00:34,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:50,200 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 42%|####2     | 88/208 [00:25<00:34,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:50,500 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 43%|####2     | 89/208 [00:25<00:34,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:50,785 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 43%|####3     | 90/208 [00:25<00:33,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:51,069 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 44%|####3     | 91/208 [00:25<00:33,  3.44it/s][WARNING|utils.py:1857] 2026-12-09 15:33:51,370 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 44%|####4     | 92/208 [00:26<00:33,  3.46it/s][WARNING|utils.py:1857] 2026-12-09 15:33:51,652 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 45%|####4     | 93/208 [00:26<00:33,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:33:51,952 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 45%|####5     | 94/208 [00:26<00:32,  3.46it/s][WARNING|utils.py:1857] 2026-12-09 15:33:52,233 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 46%|####5     | 95/208 [00:27<00:32,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:52,518 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 46%|####6     | 96/208 [00:27<00:32,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:33:52,802 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 47%|####6     | 97/208 [00:27<00:31,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:53,074 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 47%|####7     | 98/208 [00:27<00:31,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:53,360 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 48%|####7     | 99/208 [00:28<00:30,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:53,643 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 48%|####8     | 100/208 [00:28<00:30,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:53,928 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 49%|####8     | 101/208 [00:28<00:30,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:54,213 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 49%|####9     | 102/208 [00:29<00:30,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:54,494 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 50%|####9     | 103/208 [00:29<00:29,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:33:54,765 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 50%|#####     | 104/208 [00:29<00:28,  3.62it/s][WARNING|utils.py:1857] 2026-12-09 15:33:55,030 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 50%|#####     | 105/208 [00:29<00:28,  3.59it/s][WARNING|utils.py:1857] 2026-12-09 15:33:55,322 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 51%|#####     | 106/208 [00:30<00:28,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:33:55,607 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 51%|#####1    | 107/208 [00:30<00:28,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:33:55,907 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 52%|#####1    | 108/208 [00:30<00:28,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:33:56,190 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 52%|#####2    | 109/208 [00:30<00:28,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:33:56,492 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 53%|#####2    | 110/208 [00:31<00:27,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:56,761 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 53%|#####3    | 111/208 [00:31<00:27,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:57,031 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 54%|#####3    | 112/208 [00:31<00:26,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:33:57,313 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 54%|#####4    | 113/208 [00:32<00:26,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:33:57,600 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 55%|#####4    | 114/208 [00:32<00:26,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:33:57,882 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 55%|#####5    | 115/208 [00:32<00:25,  3.59it/s][WARNING|utils.py:1857] 2026-12-09 15:33:58,147 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 56%|#####5    | 116/208 [00:32<00:26,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:58,450 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 56%|#####6    | 117/208 [00:33<00:25,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:33:58,735 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 57%|#####6    | 118/208 [00:33<00:25,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:33:59,016 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 57%|#####7    | 119/208 [00:33<00:25,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:33:59,293 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 58%|#####7    | 120/208 [00:34<00:24,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:33:59,559 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 58%|#####8    | 121/208 [00:34<00:24,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:33:59,841 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 59%|#####8    | 122/208 [00:34<00:24,  3.57it/s][WARNING|utils.py:1857] 2026-12-09 15:34:00,124 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 59%|#####9    | 123/208 [00:34<00:23,  3.62it/s][WARNING|utils.py:1857] 2026-12-09 15:34:00,390 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 60%|#####9    | 124/208 [00:35<00:23,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:34:00,672 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 60%|######    | 125/208 [00:35<00:23,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:34:00,961 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 61%|######    | 126/208 [00:35<00:23,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:01,246 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 61%|######1   | 127/208 [00:36<00:23,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:34:01,552 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 62%|######1   | 128/208 [00:36<00:22,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:34:01,817 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 62%|######2   | 129/208 [00:36<00:21,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:34:02,082 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 62%|######2   | 130/208 [00:36<00:22,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:34:02,385 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 63%|######2   | 131/208 [00:37<00:21,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:02,674 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 63%|######3   | 132/208 [00:37<00:21,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:34:02,966 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 64%|######3   | 133/208 [00:37<00:21,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:34:03,240 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 64%|######4   | 134/208 [00:38<00:21,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:34:03,540 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 65%|######4   | 135/208 [00:38<00:21,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:34:03,841 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 65%|######5   | 136/208 [00:38<00:20,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:34:04,128 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 66%|######5   | 137/208 [00:38<00:20,  3.41it/s][WARNING|utils.py:1857] 2026-12-09 15:34:04,430 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 66%|######6   | 138/208 [00:39<00:20,  3.44it/s][WARNING|utils.py:1857] 2026-12-09 15:34:04,714 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 67%|######6   | 139/208 [00:39<00:20,  3.41it/s][WARNING|utils.py:1857] 2026-12-09 15:34:05,011 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 67%|######7   | 140/208 [00:39<00:20,  3.38it/s][WARNING|utils.py:1857] 2026-12-09 15:34:05,309 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 68%|######7   | 141/208 [00:40<00:19,  3.37it/s][WARNING|utils.py:1857] 2026-12-09 15:34:05,608 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 68%|######8   | 142/208 [00:40<00:19,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:34:05,889 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 69%|######8   | 143/208 [00:40<00:18,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:06,166 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 69%|######9   | 144/208 [00:40<00:17,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:34:06,430 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 70%|######9   | 145/208 [00:41<00:17,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:34:06,710 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 70%|#######   | 146/208 [00:41<00:17,  3.57it/s][WARNING|utils.py:1857] 2026-12-09 15:34:06,992 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 71%|#######   | 147/208 [00:41<00:17,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:34:07,276 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 71%|#######1  | 148/208 [00:42<00:16,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:07,557 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 72%|#######1  | 149/208 [00:42<00:16,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:07,857 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 72%|#######2  | 150/208 [00:42<00:16,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:34:08,140 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 73%|#######2  | 151/208 [00:42<00:16,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:34:08,412 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 73%|#######3  | 152/208 [00:43<00:15,  3.54it/s][WARNING|utils.py:1857] 2026-12-09 15:34:08,697 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 74%|#######3  | 153/208 [00:43<00:15,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:34:08,987 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 74%|#######4  | 154/208 [00:43<00:15,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:34:09,289 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 75%|#######4  | 155/208 [00:44<00:15,  3.41it/s][WARNING|utils.py:1857] 2026-12-09 15:34:09,593 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 75%|#######5  | 156/208 [00:44<00:15,  3.38it/s][WARNING|utils.py:1857] 2026-12-09 15:34:09,894 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 75%|#######5  | 157/208 [00:44<00:15,  3.36it/s][WARNING|utils.py:1857] 2026-12-09 15:34:10,198 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 76%|#######5  | 158/208 [00:45<00:14,  3.35it/s][WARNING|utils.py:1857] 2026-12-09 15:34:10,498 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 76%|#######6  | 159/208 [00:45<00:14,  3.40it/s][WARNING|utils.py:1857] 2026-12-09 15:34:10,780 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 77%|#######6  | 160/208 [00:45<00:14,  3.39it/s][WARNING|utils.py:1857] 2026-12-09 15:34:11,077 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 77%|#######7  | 161/208 [00:45<00:13,  3.37it/s][WARNING|utils.py:1857] 2026-12-09 15:34:11,382 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 78%|#######7  | 162/208 [00:46<00:13,  3.35it/s][WARNING|utils.py:1857] 2026-12-09 15:34:11,682 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 78%|#######8  | 163/208 [00:46<00:13,  3.40it/s][WARNING|utils.py:1857] 2026-12-09 15:34:11,964 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 79%|#######8  | 164/208 [00:46<00:12,  3.39it/s][WARNING|utils.py:1857] 2026-12-09 15:34:12,259 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 79%|#######9  | 165/208 [00:47<00:12,  3.38it/s][WARNING|utils.py:1857] 2026-12-09 15:34:12,557 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 80%|#######9  | 166/208 [00:47<00:12,  3.44it/s][WARNING|utils.py:1857] 2026-12-09 15:34:12,835 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 80%|########  | 167/208 [00:47<00:11,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:13,115 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 81%|########  | 168/208 [00:47<00:11,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:13,398 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 81%|########1 | 169/208 [00:48<00:11,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:13,682 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 82%|########1 | 170/208 [00:48<00:10,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:13,966 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 82%|########2 | 171/208 [00:48<00:10,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:14,248 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 83%|########2 | 172/208 [00:49<00:10,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:34:14,514 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 83%|########3 | 173/208 [00:49<00:09,  3.58it/s][WARNING|utils.py:1857] 2026-12-09 15:34:14,797 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 84%|########3 | 174/208 [00:49<00:09,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:15,083 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 84%|########4 | 175/208 [00:49<00:09,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:15,381 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 85%|########4 | 176/208 [00:50<00:09,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:15,661 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 85%|########5 | 177/208 [00:50<00:08,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:15,945 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 86%|########5 | 178/208 [00:50<00:08,  3.52it/s][WARNING|utils.py:1857] 2026-12-09 15:34:16,229 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 86%|########6 | 179/208 [00:51<00:08,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:16,518 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 87%|########6 | 180/208 [00:51<00:07,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:16,801 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 87%|########7 | 181/208 [00:51<00:07,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:34:17,105 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 88%|########7 | 182/208 [00:51<00:07,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:34:17,390 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 88%|########7 | 183/208 [00:52<00:07,  3.53it/s][WARNING|utils.py:1857] 2026-12-09 15:34:17,658 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 88%|########8 | 184/208 [00:52<00:06,  3.59it/s][WARNING|utils.py:1857] 2026-12-09 15:34:17,925 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 89%|########8 | 185/208 [00:52<00:06,  3.51it/s][WARNING|utils.py:1857] 2026-12-09 15:34:18,231 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 89%|########9 | 186/208 [00:53<00:06,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:18,518 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 90%|########9 | 187/208 [00:53<00:06,  3.50it/s][WARNING|utils.py:1857] 2026-12-09 15:34:18,803 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 90%|######### | 188/208 [00:53<00:05,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:19,094 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 91%|######### | 189/208 [00:53<00:05,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:19,378 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 91%|#########1| 190/208 [00:54<00:05,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:19,661 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 92%|#########1| 191/208 [00:54<00:04,  3.57it/s][WARNING|utils.py:1857] 2026-12-09 15:34:19,927 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 92%|#########2| 192/208 [00:54<00:04,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:20,232 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 93%|#########2| 193/208 [00:55<00:04,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:20,523 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 93%|#########3| 194/208 [00:55<00:04,  3.48it/s][WARNING|utils.py:1857] 2026-12-09 15:34:20,805 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 94%|#########3| 195/208 [00:55<00:03,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:21,072 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 94%|#########4| 196/208 [00:55<00:03,  3.49it/s][WARNING|utils.py:1857] 2026-12-09 15:34:21,371 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 95%|#########4| 197/208 [00:56<00:03,  3.43it/s][WARNING|utils.py:1857] 2026-12-09 15:34:21,673 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 95%|#########5| 198/208 [00:56<00:02,  3.45it/s][WARNING|utils.py:1857] 2026-12-09 15:34:21,959 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 96%|#########5| 199/208 [00:56<00:02,  3.47it/s][WARNING|utils.py:1857] 2026-12-09 15:34:22,241 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 96%|#########6| 200/208 [00:57<00:02,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:22,507 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 97%|#########6| 201/208 [00:57<00:01,  3.56it/s][WARNING|utils.py:1857] 2026-12-09 15:34:22,790 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 97%|#########7| 202/208 [00:57<00:01,  3.55it/s][WARNING|utils.py:1857] 2026-12-09 15:34:23,073 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 98%|#########7| 203/208 [00:57<00:01,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:34:23,339 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 98%|#########8| 204/208 [00:58<00:01,  3.65it/s][WARNING|utils.py:1857] 2026-12-09 15:34:23,604 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 99%|#########8| 205/208 [00:58<00:00,  3.64it/s][WARNING|utils.py:1857] 2026-12-09 15:34:23,885 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+ 99%|#########9| 206/208 [00:58<00:00,  3.60it/s][WARNING|utils.py:1857] 2026-12-09 15:34:24,155 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+100%|#########9| 207/208 [00:58<00:00,  3.62it/s][WARNING|utils.py:1857] 2026-12-09 15:34:24,420 >> Both `max_new_tokens` (=8) and `max_length`(=20) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+100%|##########| 208/208 [00:59<00:00,  4.08it/s]Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\austi\AppData\Local\Temp\jieba.cache
+Loading model cost 0.359 seconds.
+Prefix dict has been built successfully.
+100%|##########| 208/208 [00:59<00:00,  3.49it/s]
+***** predict metrics *****
+  predict_bleu-4                 =     61.514
+  predict_model_preparation_time =     0.0046
+  predict_rouge-1                =    66.2244
+  predict_rouge-2                =        0.0
+  predict_rouge-l                =    66.2244
+  predict_runtime                = 0:01:01.77
+  predict_samples_per_second     =     26.839
+  predict_steps_per_second       =      3.367
+[INFO|2026-12-09 15:34:25] llamafactory.train.sft.trainer:144 >> Saving prediction results to outputs/M5/predict_val\generated_predictions.jsonl
