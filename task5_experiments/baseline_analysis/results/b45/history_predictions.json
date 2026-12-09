@@ -1,0 +1,226 @@
+[
+  {
+    "pair": 1,
+    "mode": "H4",
+    "goal": "bed",
+    "action": "F",
+    "optimal": "R"
+  },
+  {
+    "pair": 1,
+    "mode": "H4",
+    "goal": "dresser",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 2,
+    "mode": "H4",
+    "goal": "sofa",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 2,
+    "mode": "H4",
+    "goal": "desk",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 3,
+    "mode": "H4",
+    "goal": "arm chair",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 3,
+    "mode": "H4",
+    "goal": "bed",
+    "action": "F",
+    "optimal": "R"
+  },
+  {
+    "pair": 4,
+    "mode": "H4",
+    "goal": "bed",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 4,
+    "mode": "H4",
+    "goal": "dresser",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 5,
+    "mode": "H4",
+    "goal": "dining table",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 5,
+    "mode": "H4",
+    "goal": "fridge",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 6,
+    "mode": "H4",
+    "goal": "dining table",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 6,
+    "mode": "H4",
+    "goal": "fridge",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 7,
+    "mode": "H4",
+    "goal": "television",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 7,
+    "mode": "H4",
+    "goal": "sofa",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 8,
+    "mode": "H4",
+    "goal": "dining table",
+    "action": "F",
+    "optimal": "FR"
+  },
+  {
+    "pair": 8,
+    "mode": "H4",
+    "goal": "side table",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 1,
+    "mode": "empty",
+    "goal": "bed",
+    "action": "F",
+    "optimal": "R"
+  },
+  {
+    "pair": 1,
+    "mode": "empty",
+    "goal": "dresser",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 2,
+    "mode": "empty",
+    "goal": "sofa",
+    "action": "L",
+    "optimal": "L"
+  },
+  {
+    "pair": 2,
+    "mode": "empty",
+    "goal": "desk",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 3,
+    "mode": "empty",
+    "goal": "arm chair",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 3,
+    "mode": "empty",
+    "goal": "bed",
+    "action": "R",
+    "optimal": "R"
+  },
+  {
+    "pair": 4,
+    "mode": "empty",
+    "goal": "bed",
+    "action": "L",
+    "optimal": "L"
+  },
+  {
+    "pair": 4,
+    "mode": "empty",
+    "goal": "dresser",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 5,
+    "mode": "empty",
+    "goal": "dining table",
+    "action": "L",
+    "optimal": "F"
+  },
+  {
+    "pair": 5,
+    "mode": "empty",
+    "goal": "fridge",
+    "action": "L",
+    "optimal": "L"
+  },
+  {
+    "pair": 6,
+    "mode": "empty",
+    "goal": "dining table",
+    "action": "F",
+    "optimal": "F"
+  },
+  {
+    "pair": 6,
+    "mode": "empty",
+    "goal": "fridge",
+    "action": "L",
+    "optimal": "L"
+  },
+  {
+    "pair": 7,
+    "mode": "empty",
+    "goal": "television",
+    "action": "L",
+    "optimal": "F"
+  },
+  {
+    "pair": 7,
+    "mode": "empty",
+    "goal": "sofa",
+    "action": "F",
+    "optimal": "L"
+  },
+  {
+    "pair": 8,
+    "mode": "empty",
+    "goal": "dining table",
+    "action": "L",
+    "optimal": "FR"
+  },
+  {
+    "pair": 8,
+    "mode": "empty",
+    "goal": "side table",
+    "action": "L",
+    "optimal": "L"
+  }
+]
