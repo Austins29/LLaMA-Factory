@@ -1,0 +1,2 @@
+{"episode_id": "fp221_00000", "step": 0, "condition": "recoded", "action": "RotateRight", "valid": true, "raw": "RotateRight", "label": "RotateRight", "offline": "RotateLeft", "closed": null, "jpeg_mae": 0.32, "batch_size": 1, "batch_seconds": 43.922}
+{"episode_id": "fp421_00000", "step": 0, "condition": "recoded", "action": "RotateLeft", "valid": true, "raw": "RotateLeft", "label": "MoveAhead", "offline": "MoveAhead", "closed": null, "jpeg_mae": 0.88, "batch_size": 1, "batch_seconds": 29.858}

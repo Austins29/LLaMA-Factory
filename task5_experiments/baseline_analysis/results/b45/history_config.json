@@ -1,0 +1,23 @@
+{
+  "weights": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "base_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+  "adapter_sha256": "4c310aff102e9766cd61dd8fc7a310fbd7ef2b2d49639bdb25713170a79bbdb4",
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.3",
+    "peft": "0.18.0",
+    "torchvision": "0.24.1+cpu",
+    "pillow": "13.0.0"
+  },
+  "threads": 8,
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "greedy": true,
+  "max_new_tokens": 8,
+  "history_conditions": [
+    "H4",
+    "empty"
+  ]
+}

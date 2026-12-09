@@ -1,0 +1,1 @@
+{"episode_id": "fp30_00004", "step": 0, "condition": "recoded", "action": "MoveAhead", "valid": true, "raw": "MoveAhead", "label": "RotateLeft", "offline": "RotateLeft", "closed": "MoveAhead", "jpeg_mae": 9.64, "batch_size": 1, "batch_seconds": 33.678}

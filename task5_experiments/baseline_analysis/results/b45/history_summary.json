@@ -1,0 +1,20 @@
+{
+  "totals": {
+    "H4": {
+      "correct": 8,
+      "pairs": 0,
+      "switches": 0,
+      "forward": 16
+    },
+    "empty": {
+      "correct": 11,
+      "pairs": 4,
+      "switches": 5,
+      "forward": 7
+    }
+  },
+  "changed": 9,
+  "gained": 6,
+  "lost": 3,
+  "archived_H4_agreement": 16
+}

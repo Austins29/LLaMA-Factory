@@ -1,0 +1,33 @@
+{
+  "n": 72,
+  "steps": 2810,
+  "blocked": 1821,
+  "blocked_episodes": 51,
+  "unchanged_pose": 1821,
+  "zero_mae": 1646,
+  "mae_under_one": 1821,
+  "reached": 31,
+  "stopped": 22,
+  "success": 15,
+  "missed": 16,
+  "missed_stopped": 1,
+  "missed_with_decision": 16,
+  "missed_with_visible_decision": 15,
+  "blocks_by_group": {
+    "success": 0,
+    "miss": 493,
+    "far": 1328
+  },
+  "missed_order": {
+    "reach_first": 13,
+    "no_block": 2,
+    "block_first": 1
+  },
+  "mismatch_ids": [
+    "fp29_00002"
+  ],
+  "start_mae_over_10": [
+    "fp228_00004",
+    "fp30_00004"
+  ]
+}

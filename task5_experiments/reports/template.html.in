@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigation experiments · ECE498eai</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#183a40;font:16px/1.6 system-ui,sans-serif}
+header{background:#10333c;color:white}main,header>div{margin:auto;max-width:1040px;padding:30px 5%}header>div{padding-block:46px}
+h1,h2{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(30px,5vw,48px);margin:16px 0}h2{font-size:27px}
+small{letter-spacing:.13em;color:#92e2c5;font-weight:650}header p{color:#c9dedf;max-width:740px;margin-bottom:0}
+nav{display:flex;flex-wrap:wrap;gap:22px;margin-bottom:30px}a,strong{color:#006959}a{text-underline-offset:4px}
+section{padding:10px 0 24px;border-top:1px solid #c7d8d3}aside,.scroll{border:1px solid #d6e0de;background:white;border-radius:12px;overflow:auto}aside{padding:18px}.scroll{margin:20px 0}table{width:100%;font-variant-numeric:tabular-nums;font-size:14px;border-collapse:collapse}th,td{text-align:right;padding:12px;border-top:1px solid #e5e9e6;white-space:nowrap}th{background:#e3ede9}td:first-child,th:first-child{text-align:left;font-weight:600}
+button,select{background:white;color:#164c52;font:inherit;border:1px solid #b6cac9;border-radius:6px;padding:7px;max-width:100%;margin-block:4px}button{cursor:pointer}#plot{overflow:auto}svg{display:block;min-width:570px;width:100%}.note{color:#53676a;font-size:14px}#details{margin:5px 0}
+</style></head><body><header><div><small>ECE498EAI &nbsp; / &nbsp; TASK 5</small>
+<h1>When should the agent stop?</h1><p>Follow 627 expert trajectories through three stop rules. Compare the training examples with the failures observed in 72 held-out rollouts.</p></div></header>
+<main><nav><a href="#baseline">Baseline</a><a href="#coverage">Coverage</a><a href="#explorer">Trajectory explorer</a><a href="#recovery">Recovery</a><a href="#runs">Experiments</a></nav>
+<section id="baseline"><h2>01 &nbsp; Reaching and stopping are separate decisions</h2>
+<p>The original LoRA agent came within 1.5 m in <strong>31 of 72</strong> episodes and stopped successfully in <strong>15</strong>. Among 2,509 attempts to move forward, 1,821 were blocked. An episode can include both a collision and a missed stop.</p>@@ROOMS@@
+<p class="note">Replacing actions with a stop at the first eligible decision would yield 31 successes using distance and 30 using distance plus visibility. These are interventions on recorded routes using simulator state. They are not trained policy scores.</p></section>
+<section id="coverage"><h2>02 &nbsp; What the teacher demonstrates</h2>
+<p>The candidate training set spans 78 layouts and 26 target categories. Only 6 of 627 episodes end as soon as the agent enters the success radius. For 62 episodes the simulator reports the target as invisible at first entry.</p>@@COUNTS@@
+<p><strong>A</strong> retains the original endpoint. <strong>B</strong> stops at first entry. <strong>C</strong> stops at the first decision where distance and visibility both qualify. All rules use the same initial episodes. B and C discard decisions after the new endpoint.</p>@@LABELS@@</section>
+<section id="explorer"><h2>03 &nbsp; Inspect a trajectory</h2>
+<p>Each point is a decision before the next action. The shaded area is the 1.5 m success zone. Filled markers indicate simulator visibility. The longest waits for visibility appear first.</p>
+<aside><label>Episode &nbsp;<select id="episode"></select></label> <button id="next">Next episode</button><div id="plot"></div><p id="details" aria-live="polite"></p>
+<div class="note">F forward · L turn left · R turn right · D stop. Steps here start at 1. CSV indices start at 0.</div></aside></section>
+<section id="recovery"><h2>04 &nbsp; Recovering after a mistake</h2>
+<p>None of 8,088 clean forward actions failed. We collected <strong>180 collision recoveries</strong> and <strong>156 course corrections</strong> by perturbing verified training poses and walking the replanned path to the original goal.</p>
+<p>In 65 recoveries the pose, instruction and last four actions were unchanged after the collision. We stop counting new supervision once the observed state rejoins a known example. The combined set retains 302 recovery decisions and 879 course corrections.</p></section>
+<section id="runs"><h2>05 &nbsp; Eight alternative training sets</h2><p>M0–M3 keep the decision budget fixed. M4 and M5 use rules B and C. Each smaller run has a matching A control. Each run uses the same validation, test and held-out splits.</p>@@RUNS@@<p class="note">Dataset verification is complete. The new models have not been trained. Compare interventions on validation before reporting final held-out results.</p></section></main>
+<script>
+const ds=@@SERIES@@, el=document.getElementById('episode'), target=document.getElementById('plot');
+ds.forEach((d,i)=>el.add(new Option(d[0]+' · '+d[1],i)));
+function show(){
+ const [id,goal,A,B,C,dist,vis,acts]=ds[Number(el.value)],top=Math.ceil(Math.max(...dist,2)),X=i=>54+i*790/Math.max(1,A),Y=d=>225-166*d/top;
+ let s='<svg role="img" aria-label="Distance to the target by decision" viewBox="0 0 880 270"><rect x="54" y="'+Y(1.5)+'" width="790" height="'+(225-Y(1.5))+'" fill="#dff2ec"/>';
+ for(let i=0;i<=top;i++)s+='<line x1="54" x2="844" y1="'+Y(i)+'" y2="'+Y(i)+'" stroke="#dde6e5"/><text x="42" y="'+(Y(i)+4)+'" font-size="12" text-anchor="end">'+i+' m</text>';
+ s+='<path d="M54 '+Y(1.5)+' H844" stroke="#288879" stroke-dasharray="5 4"/><polyline points="'+dist.map((v,i)=>X(i)+','+Y(v)).join(' ')+'" fill="none" stroke="#35596b" stroke-width="2.5"/>';
+ [[B,'B','#994e13'],[C,'C','#036e63'],[A,'A','#275080']].forEach(([i,l,c],j)=>{s+='<line x1="'+X(i)+'" x2="'+X(i)+'" y1="49" y2="225" stroke="'+c+'" stroke-dasharray="3 4"/><text x="'+X(i)+'" text-anchor="middle" y="'+(13+16*j)+'" fill="'+c+'" font-weight="700" font-size="14">'+l+' '+(i+1)+'</text>';});
+ dist.forEach((v,i)=>{s+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4" stroke="#205a5a" fill="'+(vis[i]?'#037365':'white')+'"><title>Step '+(i+1)+' · '+v+' m · '+acts[i]+'</title></circle><text x="'+X(i)+'" text-anchor="middle" y="244" font-size="12">'+acts[i]+'</text>';if(i%3===0)s+='<text x="'+X(i)+'" text-anchor="middle" y="263" fill="#71847f" font-size="12">'+(i+1)+'</text>'});
+ target.innerHTML=s+'</svg>';document.getElementById('details').textContent='First in range at step '+(B+1)+' ('+dist[B]+' m). In range and visible at step '+(C+1)+'. The teacher stops at step '+(A+1)+'. Rule C removes '+(A-C)+' decisions.';
+}
+el.onchange=show;document.getElementById('next').onclick=()=>{el.selectedIndex=(el.selectedIndex+1)%ds.length;show()};show();
+</script></body></html>

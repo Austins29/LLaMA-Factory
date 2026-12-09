@@ -1,0 +1,18 @@
+{
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.6",
+  "peft": "0.18.1",
+  "threads": 4,
+  "stream_fp32": false,
+  "split": "heldout",
+  "selection": [
+    "fp429_00000",
+    "fp228_00004",
+    "fp328_00003",
+    "fp30_00004",
+    "fp430_00001",
+    "fp430_00005",
+    "fp228_00000",
+    "fp228_00001"
+  ]
+}

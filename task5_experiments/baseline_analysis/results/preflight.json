@@ -1,0 +1,22 @@
+{
+  "final_available": true,
+  "original_epoch1_available": false,
+  "cuda_bf16": false,
+  "llamafactory": false,
+  "full_h4_verified": true,
+  "overrides": [
+    "num_train_epochs=1.0",
+    "learning_rate=2.0e-4"
+  ],
+  "archived_final_val": {
+    "n": 1658,
+    "correct": 1290,
+    "macro_recall": 0.590600018217713,
+    "recall": {
+      "MoveAhead": 0.8933884297520661,
+      "RotateLeft": 0.38461538461538464,
+      "RotateRight": 0.4489795918367347,
+      "Done": 0.6354166666666666
+    }
+  }
+}

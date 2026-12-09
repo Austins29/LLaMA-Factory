@@ -1,0 +1,10 @@
+scene,x,z,yaw,horizon,action_A,goal_A,episode_A,step_A,action_B,goal_B,episode_B,step_B
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateLeft,Toilet,fp421_00003,12,RotateRight,CounterTop,fp421_00001,3
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateLeft,Toilet,fp421_00003,12,RotateRight,CounterTop,fp421_00000,3
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateLeft,Toilet,fp421_00003,12,RotateRight,CounterTop,fp421_00005,5
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateRight,CounterTop,fp421_00001,3,RotateLeft,Toilet,fp421_00002,10
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateRight,CounterTop,fp421_00000,3,RotateLeft,Toilet,fp421_00002,10
+FloorPlan421,-1.0,3.25,90.0,-0.0,RotateRight,CounterTop,fp421_00005,5,RotateLeft,Toilet,fp421_00002,10
+FloorPlan221,-0.75,0.0,180.0,-0.0,RotateRight,DiningTable,fp221_00000,3,RotateLeft,Television,fp221_00004,1
+FloorPlan223,-1.25,2.25,0.0,-0.0,RotateLeft,Television,fp223_00003,16,RotateRight,FloorLamp,fp223_00004,16
+FloorPlan223,-1.25,2.25,0.0,-0.0,RotateLeft,Television,fp223_00005,31,RotateRight,FloorLamp,fp223_00004,16

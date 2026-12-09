@@ -1,0 +1,337 @@
+id,parent,scene,branch,kind,style,injected,first,length,distance,initial_range,error
+aug_1_0,fp1_00008,FloorPlan1,0,collision,missed_turn,FF,L,19,0.7305537874325567,False,"Stool_95215acf is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_1_1,fp1_00006,FloorPlan1,0,collision,missed_turn,FFFF,R,23,0.5963928839014518,False,"Stool_f121b870 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_1_2,fp1_00003,FloorPlan1,0,deviation,wrong_L,R,L,21,0.6499999761581421,False,
+aug_1_3,fp1_00004,FloorPlan1,3,deviation,wrong_R,L,R,10,0.5600049057257439,False,
+aug_10_0,fp10_00000,FloorPlan10,1,collision,missed_turn,FF,R,12,0.6525732052552761,False,"StandardIslandHeight2 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_10_1,fp10_00006,FloorPlan10,2,collision,missed_turn,FFFF,R,14,0.3972660319143146,False,"Chair_82ba0433 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_10_2,fp10_00007,FloorPlan10,16,deviation,wrong_L,R,L,9,0.7071067727571783,False,
+aug_10_3,fp10_00003,FloorPlan10,4,deviation,wrong_R,L,L,18,0.7160111933131637,False,
+aug_11_0,fp11_00000,FloorPlan11,3,collision,missed_turn,FFFF,R,10,0.7005040907131127,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_11_1,fp11_00005,FloorPlan11,6,collision,missed_turn,F,R,10,0.7005040907131127,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_11_2,fp11_00007,FloorPlan11,6,deviation,early,R,L,8,0.8582894188795632,False,
+aug_11_3,fp11_00002,FloorPlan11,6,deviation,detour,LF,R,11,0.8582894188795632,True,
+aug_12_0,fp12_00007,FloorPlan12,0,collision,missed_turn,F,L,11,0.7554663778748761,False,"Baseboard.028 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_12_1,fp12_00006,FloorPlan12,15,collision,near,FF,D,1,0.8016936404378173,True,"Baseboard.028 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_12_2,fp12_00002,FloorPlan12,6,deviation,skip_L,F,R,9,0.760369693531427,False,
+aug_12_3,fp12_00003,FloorPlan12,6,deviation,skip_R,F,L,9,0.760369693531427,False,
+aug_left_fp12_00005_5,fp12_00005,FloorPlan12,5,collision,missed_turn,FFFF,L,11,0.760369693531427,False,"Cube.589 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp12_00006_2,fp12_00006,FloorPlan12,2,collision,missed_turn,FFFF,L,14,0.8016936404378173,False,"Cube.589 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_13_0,fp13_00004,FloorPlan13,15,collision,missed_turn,FF,R,9,0.7222539989658765,False,"Walls is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_13_1,fp13_00003,FloorPlan13,4,collision,missed_turn,FFFF,R,10,0.7407433923169461,False,"Cube.690 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_13_2,fp13_00008,FloorPlan13,0,deviation,wrong_L,R,R,15,0.6830805138330697,False,
+aug_13_3,fp13_00006,FloorPlan13,12,deviation,wrong_R,L,L,10,0.8128990276709082,False,
+aug_14_0,fp14_00008,FloorPlan14,18,collision,missed_turn,FFFF,R,6,0.8558620465026753,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_14_1,fp14_00004,FloorPlan14,24,collision,missed_turn,F,R,6,0.8558620465026753,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_14_2,fp14_00006,FloorPlan14,6,deviation,early,R,L,7,0.758063195986041,False,
+aug_14_3,fp14_00002,FloorPlan14,6,deviation,detour,LFL,L,10,0.8558620465026753,False,
+aug_15_0,fp15_00007,FloorPlan15,4,collision,missed_turn,F,L,7,0.9087454091004549,False,"Cube.527 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_15_1,fp15_00001,FloorPlan15,5,collision,near,FF,L,4,0.9087454091004549,True,"Cube.527 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_15_2,fp15_00006,FloorPlan15,6,deviation,skip_L,F,L,9,0.8459191546520122,False,
+aug_15_3,fp15_00005,FloorPlan15,7,deviation,early,L,R,7,0.8459191546520122,False,
+aug_16_0,fp16_00000,FloorPlan16,22,collision,missed_turn,FF,R,8,0.8287867577269634,False,"Cube.466 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_16_1,fp16_00001,FloorPlan16,5,collision,missed_turn,FFFF,R,8,0.8287867577269634,False,"Cube.466 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_16_2,fp16_00005,FloorPlan16,18,deviation,wrong_L,R,L,8,0.7209105547290661,False,
+aug_16_3,fp16_00002,FloorPlan16,15,deviation,wrong_R,L,L,9,0.9456558324967835,False,
+aug_left_fp16_00005_14,fp16_00005,FloorPlan16,14,collision,missed_turn,F,L,11,0.7209105547290661,False,"Cube.490 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp16_00005_10,fp16_00005,FloorPlan16,10,collision,missed_turn,FFFF,L,15,0.7209105547290661,False,"Cube.490 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp16_00002_5,fp16_00002,FloorPlan16,5,collision,missed_turn,F,L,18,0.9456558324967835,False,"Cube.490 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp16_00003_6,fp16_00003,FloorPlan16,6,collision,missed_turn,FF,L,19,0.9152564797704772,False,"Cube.490 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_17_0,fp17_00004,FloorPlan17,2,collision,missed_turn,FFFF,R,8,0.9258005896728049,False,"GarbageCan_8cf8bc33 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_17_1,fp17_00001,FloorPlan17,5,collision,missed_turn,F,R,6,0.9258005896728049,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_17_2,fp17_00006,FloorPlan17,21,deviation,early,L,R,7,0.9258005896728049,False,
+aug_17_3,fp17_00000,FloorPlan17,4,deviation,detour,RF,L,10,0.8010898820081696,False,
+aug_18_0,fp18_00008,FloorPlan18,14,collision,missed_turn,F,R,15,0.7947333846825909,False,"DiningTable_098d08fe is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_18_1,fp18_00001,FloorPlan18,4,collision,near,FF,R,8,0.6464898669711342,True,"StoveTopDoor1 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_18_2,fp18_00000,FloorPlan18,10,deviation,skip_L,F,L,18,0.6464898669711342,False,
+aug_18_3,fp18_00004,FloorPlan18,18,deviation,skip_R,F,R,9,0.9078148760761723,True,
+aug_19_0,fp19_00003,FloorPlan19,13,collision,missed_turn,FF,R,9,1.355467286362504,False,"DiningTable_94239dd0 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_19_1,fp19_00006,FloorPlan19,16,collision,missed_turn,FFFF,R,9,0.8609472911383722,False,"DiningTable_94239dd0 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_19_2,fp19_00004,FloorPlan19,9,deviation,wrong_L,R,L,8,0.6103862274520189,False,
+aug_19_3,fp19_00007,FloorPlan19,5,deviation,wrong_R,L,R,8,0.6919520917720784,False,
+aug_2_0,fp2_00004,FloorPlan2,15,collision,missed_turn,FFFF,R,8,0.8007933369372,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_2_1,fp2_00001,FloorPlan2,7,collision,missed_turn,F,R,15,0.9177432148883093,False,"Wall is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_2_2,fp2_00008,FloorPlan2,7,deviation,early,R,L,8,0.9331193768050882,False,
+aug_2_3,fp2_00006,FloorPlan2,24,deviation,detour,RFR,R,10,0.9331193768050882,False,
+aug_20_0,fp20_00008,FloorPlan20,10,collision,missed_turn,FFFF,L,8,0.9405578373955831,False,"DiningTable_98c31cee is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_20_1,fp20_00002,FloorPlan20,11,collision,missed_turn,F,R,13,0.7521922232528365,False,"Cup_7ac24cdf is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_20_2,fp20_00006,FloorPlan20,20,deviation,early,L,R,7,0.8314350311545462,False,
+aug_20_3,fp20_00004,FloorPlan20,10,deviation,detour,RFR,L,7,0.7521922232528365,True,
+aug_201_0,fp201_00001,FloorPlan201,10,collision,missed_turn,F,R,10,0.48013437468339193,False,"Curtains_6b75d592 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_201_1,fp201_00004,FloorPlan201,14,collision,near,FF,R,8,0.506982526164048,True,"Box_c586a821 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_201_2,fp201_00002,FloorPlan201,13,deviation,skip_L,F,L,9,0.4489858826861539,True,
+aug_201_3,fp201_00003,FloorPlan201,17,deviation,skip_R,F,R,13,0.8382090513148225,False,
+aug_203_0,fp203_00008,FloorPlan203,8,collision,missed_turn,FFFF,L,11,1.2244119236350914,False,"Sofa_4d86a6f3 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_203_1,fp203_00002,FloorPlan203,12,collision,missed_turn,F,R,14,1.2244119236350914,False,"GarbageCan_ca3c7c58 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_203_2,fp203_00006,FloorPlan203,23,deviation,early,R,L,7,1.2244119236350914,False,
+aug_203_3,fp203_00000,FloorPlan203,21,deviation,detour,LF,R,8,0.8874331641964126,False,
+aug_204_0,fp204_00002,FloorPlan204,19,collision,missed_turn,F,L,9,0.4310732421680281,False,"FP204:Room.004 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_204_1,fp204_00008,FloorPlan204,15,collision,near,FF,L,8,1.1180654654089366,True,"Chair_1dc322ce is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_204_2,fp204_00004,FloorPlan204,16,deviation,skip_L,F,L,9,1.1180654654089366,True,
+aug_204_3,fp204_00003,FloorPlan204,18,deviation,skip_R,F,R,10,0.6362408258089118,False,
+aug_205_0,fp205_00001,FloorPlan205,9,collision,missed_turn,FF,R,9,0.9672027397979589,False,"DeskLamp_30f439f5 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_205_1,fp205_00005,FloorPlan205,14,collision,missed_turn,FFFF,R,14,0.4956955829174822,False,"ArmChair_13373004 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_205_2,fp205_00000,FloorPlan205,7,deviation,wrong_L,R,L,14,0.6784585600749378,False,
+aug_205_3,fp205_00003,FloorPlan205,23,deviation,wrong_R,L,R,8,0.9672027397979589,False,
+aug_206_0,fp206_00008,FloorPlan206,2,collision,missed_turn,FFFF,R,14,0.6072213438681987,False,"CoffeeTable_ceb40a32 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_206_1,fp206_00004,FloorPlan206,7,collision,missed_turn,F,R,15,0.557586821129537,False,"HousePlant_e8350544 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_206_2,fp206_00000,FloorPlan206,11,deviation,early,L,R,8,0.8450453519469897,False,
+aug_206_3,fp206_00003,FloorPlan206,15,deviation,detour,RFR,R,10,0.8450453519469897,False,
+aug_207_0,fp207_00002,FloorPlan207,16,collision,missed_turn,F,R,18,0.47902277578624536,False,"ArmChair_0eea4a04 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_207_1,fp207_00001,FloorPlan207,11,collision,near,FF,L,7,0.6996367736547805,True,"Sofa_de479548 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_207_2,fp207_00000,FloorPlan207,14,deviation,skip_L,F,L,7,0.8272248663080992,True,
+aug_207_3,fp207_00004,FloorPlan207,4,deviation,skip_R,F,R,11,0.8272248663080992,True,
+aug_208_0,fp208_00002,FloorPlan208,23,collision,missed_turn,FF,R,12,0.5956181832602282,False,"Ottoman_f2849c68 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_208_1,fp208_00003,FloorPlan208,19,collision,missed_turn,FFFF,R,13,0.8586027014224025,False,"FP208:StandardWallSize is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_208_2,fp208_00001,FloorPlan208,17,deviation,wrong_L,R,R,10,0.736022621868253,False,
+aug_208_3,fp208_00006,FloorPlan208,21,deviation,wrong_R,L,L,7,0.5956181832602282,False,
+aug_209_0,fp209_00005,FloorPlan209,17,collision,missed_turn,FFFF,R,13,0.5657167387305847,False,"Dresser_1387aa57 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_209_1,fp209_00006,FloorPlan209,9,collision,missed_turn,F,R,12,0.6020320532666801,False,"GarbageCan_a99d32f7 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_209_2,fp209_00008,FloorPlan209,21,deviation,early,R,L,7,0.6020320532666801,False,
+aug_209_3,fp209_00004,FloorPlan209,18,deviation,detour,RF,L,11,0.5657190570857589,False,
+aug_210_0,fp210_00000,FloorPlan210,13,collision,missed_turn,F,R,10,0.6316188295799697,False,"SideTable_b8e8e9d9 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_210_1,fp210_00006,FloorPlan210,27,collision,near,FF,D,1,0.9866275371933451,True,"Sofa_8e2f971e is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_210_2,fp210_00002,FloorPlan210,13,deviation,skip_L,F,R,10,0.9866275371933451,False,
+aug_210_3,fp210_00005,FloorPlan210,9,deviation,skip_R,F,R,12,0.9866275371933451,False,
+aug_211_0,fp211_00000,FloorPlan211,4,collision,missed_turn,FF,R,12,0.8383202650322609,False,"SideTable_dd3eb02f is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_211_1,fp211_00003,FloorPlan211,19,collision,missed_turn,FFFF,R,12,0.8383202650322609,False,"SideTable_dd3eb02f is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_211_2,fp211_00005,FloorPlan211,7,deviation,wrong_L,R,L,6,0.7872896039787992,False,
+aug_211_3,fp211_00006,FloorPlan211,7,deviation,wrong_R,L,R,14,0.4372887779003073,False,
+aug_left_fp211_00001_25,fp211_00001,FloorPlan211,25,collision,near,FFFF,L,10,0.8096871159672644,True,"Sofa_8c1a113a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp211_00007_6,fp211_00007,FloorPlan211,6,collision,missed_turn,FF,L,16,0.6895630125392713,False,"Sofa_8c1a113a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp211_00006_3,fp211_00006,FloorPlan211,3,collision,missed_turn,FF,L,17,0.4372887779003073,False,"CoffeeTable_2e1ddfae is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp211_00002_2,fp211_00002,FloorPlan211,2,collision,missed_turn,F,L,19,0.4372887779003073,False,"Sofa_8c1a113a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_212_0,fp212_00008,FloorPlan212,11,collision,missed_turn,FFFF,R,11,0.6724392984152906,False,"ArmChair_6b1a8eb6 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_212_1,fp212_00001,FloorPlan212,3,collision,missed_turn,F,R,12,0.4887624165612145,False,"Wall is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_212_2,fp212_00004,FloorPlan212,4,deviation,early,L,R,8,0.8669063963375903,False,
+aug_212_3,fp212_00006,FloorPlan212,15,deviation,detour,LFR,F,11,0.5970481983613529,False,
+aug_213_0,fp213_00007,FloorPlan213,5,collision,missed_turn,F,R,10,0.7134973077413885,False,"ArmChair_2e678c2a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_213_1,fp213_00002,FloorPlan213,21,collision,near,FF,L,10,0.5533424970792173,True,"ArmChair_2e678c2a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_213_2,fp213_00003,FloorPlan213,10,deviation,skip_L,F,L,11,0.9624715676424034,False,
+aug_213_3,fp213_00008,FloorPlan213,4,deviation,skip_R,F,R,14,0.9624715676424034,False,
+aug_214_0,fp214_00004,FloorPlan214,17,collision,missed_turn,FF,R,11,1.3142952779067594,False,"Sofa_44a0de36 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_214_1,fp214_00002,FloorPlan214,5,collision,missed_turn,FFFF,R,5,1.3142952779067594,False,"Sofa_44a0de36 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_214_2,fp214_00008,FloorPlan214,9,deviation,wrong_L,R,R,11,0.9483137108008658,False,
+aug_214_3,fp214_00000,FloorPlan214,10,deviation,wrong_R,L,L,10,0.5040793450281376,False,
+aug_215_0,fp215_00004,FloorPlan215,10,collision,missed_turn,FFFF,R,11,0.567850425339487,False,"Chair_9da35d94 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_215_1,fp215_00008,FloorPlan215,8,collision,missed_turn,F,R,18,0.7318506976194482,False,"Chair_fab4339a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_215_2,fp215_00006,FloorPlan215,15,deviation,early,R,L,7,0.7831926373370417,False,
+aug_215_3,fp215_00000,FloorPlan215,5,deviation,detour,RF,L,10,0.567850425339487,False,
+aug_216_0,fp216_00008,FloorPlan216,7,collision,missed_turn,F,R,8,0.8540416431846093,False,"SideTable_f6f6cd65 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_216_1,fp216_00000,FloorPlan216,14,collision,near,FF,R,10,0.6682443918084328,True,"SideTable_5f572c2d is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_216_2,fp216_00005,FloorPlan216,10,deviation,skip_L,F,L,12,0.4855484726370166,False,
+aug_216_3,fp216_00003,FloorPlan216,11,deviation,skip_R,F,R,12,0.4855569151838325,False,
+aug_217_0,fp217_00000,FloorPlan217,14,collision,missed_turn,FF,R,6,1.2647236060221856,False,"Sofa_1fe519c7 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_217_1,fp217_00005,FloorPlan217,19,collision,missed_turn,FFFF,R,6,1.2647236060221856,False,"Sofa_1fe519c7 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_217_2,fp217_00007,FloorPlan217,12,deviation,wrong_L,R,L,11,0.7500496650766598,False,
+aug_217_3,fp217_00002,FloorPlan217,6,deviation,wrong_R,L,L,11,0.7500496650766598,False,
+aug_218_0,fp218_00005,FloorPlan218,1,collision,missed_turn,FFFF,L,10,0.8340662637012666,False,"Dresser_0b52550f is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_218_1,fp218_00003,FloorPlan218,19,collision,missed_turn,F,R,14,0.8956072891562324,False,"DiningTable_8c4c9ab2 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_218_2,fp218_00008,FloorPlan218,18,deviation,early,L,R,9,0.6140297616544029,False,
+aug_218_3,fp218_00007,FloorPlan218,23,deviation,detour,RFR,L,9,0.6035407856062595,True,
+aug_left_fp218_00001_15,fp218_00001,FloorPlan218,15,collision,near,FFFF,L,11,0.8651420596123318,True,"Plate_e51183b3 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp218_00002_13,fp218_00002,FloorPlan218,13,collision,near,F,L,11,0.8651420596123318,True,"Plate_e51183b3 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_219_0,fp219_00003,FloorPlan219,6,collision,missed_turn,F,R,8,0.7307290795262418,False,"Box_81ae1239 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_219_1,fp219_00002,FloorPlan219,8,collision,near,FF,R,8,0.8400521903878617,True,"Dresser_83151351 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_219_2,fp219_00000,FloorPlan219,1,deviation,skip_L,F,L,12,0.6733084072212112,False,
+aug_219_3,fp219_00007,FloorPlan219,6,deviation,skip_R,F,R,14,0.7941488014850328,False,
+aug_220_0,fp220_00006,FloorPlan220,20,collision,missed_turn,FF,R,7,0.49735710549162016,False,"ArmChair_6512de53 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_220_1,fp220_00001,FloorPlan220,11,collision,missed_turn,FFFF,R,7,0.49735710549162016,False,"ArmChair_6512de53 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_220_2,fp220_00000,FloorPlan220,4,deviation,detour,LF,R,9,0.49147726092865124,False,
+aug_220_3,fp220_00004,FloorPlan220,0,deviation,wrong_R,L,L,17,0.46348903398133295,False,
+aug_3_0,fp3_00001,FloorPlan3,3,collision,missed_turn,F,R,14,1.109647922374733,False,"Fridge_1ee0e79b is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_3_1,fp3_00008,FloorPlan3,16,collision,near,FF,L,2,0.9977892313979225,True,"Cube.001 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_3_2,fp3_00007,FloorPlan3,6,deviation,skip_L,F,R,8,0.8118528309439065,False,
+aug_3_3,fp3_00006,FloorPlan3,17,deviation,skip_R,F,R,10,0.7675011454595433,False,
+aug_301_0,fp301_00006,FloorPlan301,13,collision,missed_turn,FF,R,9,0.5699550682622996,False,"DogBed_14b313d5 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_301_1,fp301_00005,FloorPlan301,15,collision,missed_turn,FFFF,R,6,0.5780562195989084,False,"DogBed_14b313d5 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_301_2,fp301_00008,FloorPlan301,17,deviation,wrong_L,R,R,9,0.5780562195989084,False,
+aug_301_3,fp301_00001,FloorPlan301,4,deviation,wrong_R,L,L,9,0.5514056864943124,False,
+aug_left_fp301_00000_6,fp301_00000,FloorPlan301,6,collision,missed_turn,FF,L,13,0.5514056864943124,False,"DogBed_14b313d5 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_left_fp301_00002_6,fp301_00002,FloorPlan301,6,collision,missed_turn,FF,L,13,0.5514056864943124,False,"DogBed_14b313d5 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_left_fp301_00003_6,fp301_00003,FloorPlan301,6,collision,missed_turn,FF,L,13,0.5514056864943124,False,"DogBed_14b313d5 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_302_0,fp302_00006,FloorPlan302,1,collision,missed_turn,FFFF,R,12,0.5522986462440111,False,"Bed_8cf68e5e is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_302_1,fp302_00007,FloorPlan302,0,collision,missed_turn,F,R,14,0.6007308120972891,False,"Desk_ceff0142 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_302_2,fp302_00001,FloorPlan302,8,deviation,early,L,R,7,0.5522986462440111,False,
+aug_302_3,fp302_00000,FloorPlan302,8,deviation,detour,RFL,L,10,0.9974766748318239,False,
+aug_left_fp302_00003_12,fp302_00003,FloorPlan302,12,collision,near,FFFF,L,3,0.5522986462440111,True,"Chair_3908e2ce is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_left_fp302_00004_10,fp302_00004,FloorPlan302,10,collision,near,F,L,3,0.5522986462440111,True,"Chair_3908e2ce is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_left_fp302_00006_10,fp302_00006,FloorPlan302,10,collision,near,F,L,3,0.5522986462440111,True,"Chair_3908e2ce is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_303_0,fp303_00007,FloorPlan303,0,collision,missed_turn,F,R,13,0.8488097306148538,False,"Bed_03a92174 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_303_1,fp303_00006,FloorPlan303,12,collision,near,FF,L,2,0.853295655093253,True,"Desk_7ca308cf is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_303_2,fp303_00002,FloorPlan303,5,deviation,skip_L,F,L,11,0.8488097306148538,False,
+aug_303_3,fp303_00005,FloorPlan303,5,deviation,skip_R,F,R,11,0.853295655093253,True,
+aug_304_0,fp304_00002,FloorPlan304,5,collision,missed_turn,FF,R,9,0.8186529725574062,False,"Box_5e1d6ad4 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_304_1,fp304_00008,FloorPlan304,5,collision,near,FFFF,R,3,0.8186529725574062,True,"Chair_765a54dc is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_304_2,fp304_00006,FloorPlan304,6,deviation,wrong_L,R,L,7,0.8014770150295338,False,
+aug_304_3,fp304_00001,FloorPlan304,11,deviation,wrong_R,L,L,10,0.6610418906639963,False,
+aug_305_0,fp305_00001,FloorPlan305,3,collision,missed_turn,FFFF,R,8,0.8237435274375702,False,"LaundryHamper_ab15b7c3 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_305_1,fp305_00000,FloorPlan305,4,collision,missed_turn,F,R,8,0.8237435274375702,False,"LaundryHamper_ab15b7c3 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_305_2,fp305_00002,FloorPlan305,11,deviation,early,L,R,7,0.8237435274375702,False,
+aug_305_3,fp305_00007,FloorPlan305,10,deviation,detour,RF,L,7,0.6996267985791796,True,
+aug_306_0,fp306_00000,FloorPlan306,7,collision,near,F,R,5,0.8705998811238334,True,"Chair_44874db2 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_306_1,fp306_00008,FloorPlan306,9,collision,near,FF,D,1,0.8223389286915738,True,"Desk_f6ca6597 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_306_2,fp306_00006,FloorPlan306,4,deviation,skip_R,F,R,9,0.8100368400950916,False,
+aug_306_3,fp306_00001,FloorPlan306,0,deviation,skip_R,F,R,17,0.8100368400950916,False,
+aug_307_0,fp307_00007,FloorPlan307,4,collision,near,FF,L,7,1.082201966447636,True,"Bed_50f011f1 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_307_1,fp307_00002,FloorPlan307,6,collision,near,FFFF,L,4,1.082201966447636,True,"Bed_50f011f1 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_307_2,fp307_00004,FloorPlan307,0,deviation,wrong_L,R,R,7,1.082201966447636,False,
+aug_307_3,fp307_00001,FloorPlan307,3,deviation,wrong_R,L,R,9,0.7329956501503447,False,
+aug_308_0,fp308_00002,FloorPlan308,5,collision,missed_turn,FFFF,R,8,1.2301817479785877,False,"LaundryHamper_a62c579f is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_308_1,fp308_00004,FloorPlan308,0,collision,missed_turn,F,R,10,1.2301817479785877,False,"Chair_6e6e901a is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_308_2,fp308_00006,FloorPlan308,1,deviation,early,R,L,7,1.2301817479785877,False,
+aug_308_3,fp308_00005,FloorPlan308,4,deviation,detour,LFL,L,11,1.2301817479785877,False,
+aug_309_0,fp309_00008,FloorPlan309,1,collision,missed_turn,F,R,10,0.7383277552394742,False,"Cabinet_5cccaab9 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_309_1,fp309_00007,FloorPlan309,21,collision,near,FF,R,2,0.5793935242998942,True,"FP309:StandardWallSize.006 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_309_2,fp309_00001,FloorPlan309,13,deviation,skip_L,F,L,13,0.4029436076172719,False,
+aug_309_3,fp309_00006,FloorPlan309,22,deviation,skip_R,F,R,11,0.8360862717684466,False,
+aug_310_0,fp310_00001,FloorPlan310,3,collision,missed_turn,FF,R,9,0.9917000854383384,False,"Bed_9c6d6b19 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_310_1,fp310_00005,FloorPlan310,1,collision,missed_turn,FFFF,R,12,0.9917000854383384,False,"CD_b2faf0a7 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_310_2,fp310_00006,FloorPlan310,7,deviation,wrong_L,R,L,11,0.9917000854383384,False,
+aug_310_3,fp310_00002,FloorPlan310,2,deviation,wrong_R,L,L,8,1.2025989965136152,False,
+aug_311_0,fp311_00004,FloorPlan311,24,collision,missed_turn,FFFF,R,9,0.7513743262029733,False,"Chair_2080ec65 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_311_1,fp311_00001,FloorPlan311,23,collision,missed_turn,F,R,9,0.7513743262029733,False,"Chair_2080ec65 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_311_2,fp311_00007,FloorPlan311,11,deviation,early,L,R,7,1.3455157614248765,False,
+aug_311_3,fp311_00003,FloorPlan311,19,deviation,detour,RF,L,7,0.8245467672149741,False,
+aug_312_0,fp312_00004,FloorPlan312,3,collision,missed_turn,F,R,6,1.065376759959209,False,"Desk_1a865130 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_312_1,fp312_00002,FloorPlan312,7,collision,near,FF,R,10,0.7758760495745178,True,"Chair_5b439f2b is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_312_2,fp312_00001,FloorPlan312,0,deviation,skip_L,F,L,11,0.7758760495745178,False,
+aug_312_3,fp312_00007,FloorPlan312,18,deviation,skip_R,F,R,11,0.7758760495745178,False,
+aug_313_0,fp313_00003,FloorPlan313,1,collision,missed_turn,FF,R,6,1.2516756663609447,False,"ShelvingUnit_296369eb is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_313_1,fp313_00001,FloorPlan313,6,collision,missed_turn,FFFF,R,10,0.5393180414783303,False,"GarbageCan_02890180 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_313_2,fp313_00006,FloorPlan313,3,deviation,wrong_L,R,L,16,1.2516756663609447,False,
+aug_313_3,fp313_00007,FloorPlan313,4,deviation,wrong_R,L,L,8,0.5642837704865571,False,
+aug_314_0,fp314_00007,FloorPlan314,6,collision,missed_turn,FFFF,R,11,0.9939670448504208,False,"Bed_4022bb8a is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_314_1,fp314_00006,FloorPlan314,0,collision,missed_turn,F,L,12,0.9221477383085414,False,"Bed_4022bb8a is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_314_2,fp314_00003,FloorPlan314,8,deviation,early,R,L,7,0.712909723611581,False,
+aug_314_3,fp314_00002,FloorPlan314,10,deviation,detour,RFL,L,9,0.712909723611581,False,
+aug_315_0,fp315_00007,FloorPlan315,12,collision,missed_turn,F,R,9,0.6603245659199706,False,"GarbageCan_c584bdde is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_315_1,fp315_00001,FloorPlan315,18,collision,near,FF,R,8,0.7217198116344776,True,"GarbageCan_c584bdde is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_315_2,fp315_00004,FloorPlan315,9,deviation,skip_L,F,L,10,1.233098736586067,False,
+aug_315_3,fp315_00000,FloorPlan315,3,deviation,skip_R,F,R,11,0.7868530340907753,False,
+aug_316_0,fp316_00007,FloorPlan316,9,collision,missed_turn,FF,R,10,0.8678755108148771,False,"Chair_01047307 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_316_1,fp316_00004,FloorPlan316,5,collision,near,FFFF,R,6,0.8678755108148771,True,"Desk_f3b55d5c is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_316_2,fp316_00006,FloorPlan316,4,deviation,wrong_L,R,L,8,0.9483740320472275,False,
+aug_316_3,fp316_00005,FloorPlan316,4,deviation,wrong_R,L,R,7,0.9483740320472275,False,
+aug_317_0,fp317_00005,FloorPlan317,10,collision,missed_turn,FFFF,R,13,0.9357053392641631,False,"Wall is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_317_1,fp317_00006,FloorPlan317,0,collision,missed_turn,F,R,14,0.6763739128221881,False,"Wall is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_317_2,fp317_00008,FloorPlan317,7,deviation,early,L,R,7,0.6763739128221881,False,
+aug_317_3,fp317_00007,FloorPlan317,8,deviation,detour,RF,L,7,0.6763739128221881,True,
+aug_318_0,fp318_00003,FloorPlan318,9,collision,missed_turn,F,L,12,0.7137260883213572,False,"Chair_ed406845 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_318_1,fp318_00001,FloorPlan318,8,collision,near,FF,L,10,0.7673833994525104,True,"Chair_ed406845 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_318_2,fp318_00007,FloorPlan318,6,deviation,skip_L,F,R,13,0.7673833994525104,False,
+aug_318_3,fp318_00006,FloorPlan318,4,deviation,skip_R,F,L,13,0.7673833994525104,False,
+aug_319_0,fp319_00000,FloorPlan319,9,collision,missed_turn,FF,R,10,0.5072221863341025,False,"FP319:Cylinder.028 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_319_1,fp319_00007,FloorPlan319,2,collision,missed_turn,FFFF,R,12,0.5550079710041462,False,"Bed_09eb8f31 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_319_2,fp319_00004,FloorPlan319,3,deviation,wrong_L,R,L,11,0.5550079710041462,False,
+aug_319_3,fp319_00005,FloorPlan319,15,deviation,wrong_R,L,L,10,0.4119686858255076,False,
+aug_320_0,fp320_00001,FloorPlan320,0,collision,missed_turn,FFFF,R,9,0.9407428133307292,False,"FP320:StandardWallSize.017 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_320_1,fp320_00003,FloorPlan320,6,collision,missed_turn,F,R,15,0.9407428133307292,False,"Footstool_69a94cb5 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_320_2,fp320_00007,FloorPlan320,8,deviation,early,L,R,7,0.6484777492745202,False,
+aug_320_3,fp320_00005,FloorPlan320,2,deviation,detour,RFL,L,9,0.6484777492745202,False,
+aug_4_0,fp4_00007,FloorPlan4,10,collision,missed_turn,FF,R,16,0.5786143003871996,False,"DiningTable_1b169e21 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_4_1,fp4_00001,FloorPlan4,4,collision,missed_turn,FFFF,R,18,1.0974309789258991,False,"Fridge_052e6042 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_4_2,fp4_00005,FloorPlan4,5,deviation,wrong_L,R,L,8,0.7697077897712381,False,
+aug_4_3,fp4_00002,FloorPlan4,5,deviation,wrong_R,L,L,11,1.0974309789258991,False,
+aug_401_0,fp401_00004,FloorPlan401,5,collision,missed_turn,FFFF,R,12,1.0476274798372438,False,"FP401:polySurface299 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_401_1,fp401_00006,FloorPlan401,0,collision,missed_turn,F,R,14,0.6167794772674158,False,"WallShelf is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_401_2,fp401_00003,FloorPlan401,13,deviation,early,R,L,7,0.8187661321012499,False,
+aug_401_3,fp401_00005,FloorPlan401,16,deviation,detour,RF,R,10,0.8187661321012499,False,
+aug_402_0,fp402_00008,FloorPlan402,5,collision,missed_turn,F,L,9,0.4115501289043792,False,"Toilet_9df0ef64 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_402_1,fp402_00002,FloorPlan402,6,collision,near,FF,R,6,0.6349112204116814,True,"SinkCabinet is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_402_2,fp402_00006,FloorPlan402,4,deviation,skip_L,F,L,11,0.4115501289043792,False,
+aug_402_3,fp402_00000,FloorPlan402,1,deviation,skip_R,F,R,12,0.6349112204116814,False,
+aug_left_fp402_00005_4,fp402_00005,FloorPlan402,4,collision,missed_turn,FF,L,13,0.6349112204116814,False,"Toilet_9df0ef64 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_403_0,fp403_00001,FloorPlan403,6,collision,missed_turn,FF,L,8,0.6603103120191236,False,"GarbageCan_d9538a76 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_403_1,fp403_00004,FloorPlan403,16,collision,near,FFFF,R,2,0.45481973377119383,True,"ScrubBrush_c1fbe79a is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_403_2,fp403_00005,FloorPlan403,9,deviation,wrong_L,R,L,10,0.6603103120191236,False,
+aug_403_3,fp403_00008,FloorPlan403,5,deviation,wrong_R,L,R,12,0.7773316977692304,False,
+aug_404_0,fp404_00003,FloorPlan404,0,collision,missed_turn,FFFF,L,16,0.7284015893163169,False,"FP404:Cube.1397 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_404_1,fp404_00007,FloorPlan404,12,collision,near,F,L,5,0.7284015893163169,True,"FP404:Walls is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_404_2,fp404_00000,FloorPlan404,8,deviation,early,L,R,7,0.6063991864723602,False,
+aug_404_3,fp404_00008,FloorPlan404,3,deviation,detour,LFR,F,9,0.9777103424634306,False,
+aug_left_fp404_00003_11,fp404_00003,FloorPlan404,11,collision,near,FF,L,5,0.7284015893163169,True,"FP404:Walls is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_405_0,fp405_00003,FloorPlan405,4,collision,missed_turn,F,R,6,0.8998162586708989,False,"Toilet_21ae848c is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_405_1,fp405_00008,FloorPlan405,7,collision,near,FF,R,7,0.5519511106093925,True,"FP405:polySurface387 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_405_2,fp405_00000,FloorPlan405,0,deviation,skip_L,F,L,14,0.5519511106093925,False,
+aug_405_3,fp405_00004,FloorPlan405,7,deviation,skip_R,F,R,12,0.5519511106093925,False,
+aug_406_0,fp406_00007,FloorPlan406,6,collision,missed_turn,FF,R,9,0.9429808829029367,False,"GarbageCan_aa866367 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_406_1,fp406_00005,FloorPlan406,4,collision,missed_turn,FFFF,R,10,0.9429808829029367,False,"GarbageCan_aa866367 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_406_2,fp406_00000,FloorPlan406,0,deviation,wrong_L,R,L,10,0.9429808829029367,False,
+aug_406_3,fp406_00002,FloorPlan406,8,deviation,wrong_R,L,L,8,0.7833057476721785,False,
+aug_407_0,fp407_00003,FloorPlan407,1,collision,missed_turn,FFFF,L,9,0.5335774947140993,False,"Toilet_2be504e6 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_407_1,fp407_00008,FloorPlan407,0,collision,missed_turn,F,R,10,0.5335774947140993,False,"FP407:Walls is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_407_2,fp407_00001,FloorPlan407,3,deviation,early,R,L,8,0.5335774947140993,False,
+aug_407_3,fp407_00007,FloorPlan407,5,deviation,detour,RF,L,8,0.5335774947140993,True,
+aug_left_fp407_00003_0,fp407_00003,FloorPlan407,0,collision,missed_turn,FFFF,L,10,0.5335774947140993,False,"FP407:Walls is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp407_00007_0,fp407_00007,FloorPlan407,0,collision,missed_turn,FFFF,L,13,0.5335774947140993,False,"FP407:Door.004 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_408_0,fp408_00001,FloorPlan408,7,collision,missed_turn,F,R,11,0.7903095807881944,False,"Toilet_d1fd0c2a is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_408_1,fp408_00000,FloorPlan408,14,collision,near,FF,L,6,0.5565294415927964,True,"FP408:polySurface308 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_408_2,fp408_00006,FloorPlan408,8,deviation,skip_L,F,L,12,0.7903095807881944,False,
+aug_408_3,fp408_00002,FloorPlan408,0,deviation,skip_R,F,R,13,0.7903095807881944,False,
+aug_409_0,fp409_00001,FloorPlan409,4,collision,missed_turn,FF,R,8,0.7474871317132188,False,"Drawer_1b47440c is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_409_1,fp409_00003,FloorPlan409,5,collision,missed_turn,FFFF,R,7,0.7474871317132188,False,"Drawer_1b47440c is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_409_2,fp409_00000,FloorPlan409,0,deviation,wrong_L,R,R,10,0.7474871317132188,False,
+aug_409_3,fp409_00004,FloorPlan409,6,deviation,wrong_R,L,L,8,0.7460241205276437,False,
+aug_410_0,fp410_00007,FloorPlan410,5,collision,missed_turn,FFFF,R,9,0.5813439828213863,False,"CounterTopMesh is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_410_1,fp410_00005,FloorPlan410,4,collision,missed_turn,F,R,9,0.6142345002500721,False,"Toilet_010e9fe4 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_410_2,fp410_00008,FloorPlan410,16,deviation,early,R,L,7,0.6142345002500721,False,
+aug_410_3,fp410_00004,FloorPlan410,9,deviation,detour,RFL,L,9,0.5813439828213863,False,
+aug_411_0,fp411_00006,FloorPlan411,4,collision,missed_turn,F,R,19,0.6212608630115339,False,"CounterTopMesh is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_411_1,fp411_00000,FloorPlan411,6,collision,near,FF,R,6,0.8250184559912844,True,"Bathtub_d7cfcdb9 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_411_2,fp411_00002,FloorPlan411,1,deviation,skip_L,F,L,9,0.8160233744057094,False,
+aug_411_3,fp411_00007,FloorPlan411,1,deviation,skip_R,F,R,11,0.8160233744057094,False,
+aug_412_0,fp412_00000,FloorPlan412,3,collision,missed_turn,FF,R,11,0.6857121568669006,False,"Toilet_c33a264a is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_412_1,fp412_00008,FloorPlan412,3,collision,missed_turn,FFFF,R,11,0.6857121568669006,False,"Toilet_c33a264a is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_412_2,fp412_00004,FloorPlan412,0,deviation,wrong_L,R,R,12,0.604119165185165,False,
+aug_412_3,fp412_00007,FloorPlan412,5,deviation,wrong_R,L,R,11,0.604119165185165,False,
+aug_413_0,fp413_00008,FloorPlan413,3,collision,missed_turn,FFFF,R,12,0.7148286274762279,False,"FP413:Walls is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_413_1,fp413_00005,FloorPlan413,0,collision,missed_turn,F,L,16,0.7948993805333071,False,"Drawer_7bfdc712 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_413_2,fp413_00000,FloorPlan413,6,deviation,early,L,R,7,0.7948993805333071,False,
+aug_413_3,fp413_00002,FloorPlan413,4,deviation,detour,LF,R,9,0.7948993805333071,False,
+aug_414_0,fp414_00000,FloorPlan414,2,collision,missed_turn,F,R,13,0.830202318698697,False,"Bathtub_7cb5186d is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_414_1,fp414_00003,FloorPlan414,10,collision,near,FF,L,2,0.830202318698697,True,"FP414:Cube.1890 is blocking Agent 0 from moving by (-0.2500, 0.0000, 0.0000)."
+aug_414_2,fp414_00007,FloorPlan414,0,deviation,skip_L,F,L,15,0.723488885407159,False,
+aug_414_3,fp414_00002,FloorPlan414,1,deviation,skip_R,F,R,11,0.830202318698697,False,
+aug_left_fp414_00004_2,fp414_00004,FloorPlan414,2,collision,missed_turn,FFFF,L,14,0.723488885407159,False,"Bathtub_7cb5186d is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_left_fp414_00004_0,fp414_00004,FloorPlan414,0,collision,missed_turn,F,L,16,0.723488885407159,False,"GarbageCan_c96e2d4c is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_415_0,fp415_00004,FloorPlan415,4,collision,missed_turn,FF,R,16,0.4606788658623713,False,"FP415:polySurface333 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_415_1,fp415_00002,FloorPlan415,4,collision,missed_turn,FFFF,R,16,0.4606788658623713,False,"FP415:polySurface333 is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_415_2,fp415_00003,FloorPlan415,0,deviation,wrong_L,R,R,19,0.5542787644757604,False,
+aug_415_3,fp415_00001,FloorPlan415,8,deviation,wrong_R,L,L,7,0.7091924121458408,False,
+aug_416_0,fp416_00001,FloorPlan416,12,collision,missed_turn,FFFF,R,9,0.6374206161215438,False,"FP416:Handle_Back.007 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_416_1,fp416_00004,FloorPlan416,0,collision,missed_turn,F,L,16,0.614363064505835,False,"FP416:Walls is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_416_2,fp416_00003,FloorPlan416,3,deviation,early,L,R,7,0.614363064505835,False,
+aug_416_3,fp416_00000,FloorPlan416,7,deviation,detour,LFL,L,9,0.614363064505835,True,
+aug_418_0,fp418_00008,FloorPlan418,4,collision,missed_turn,FF,R,12,0.5543992821552098,False,"ShowerDoor_852bb56a is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_418_1,fp418_00006,FloorPlan418,0,collision,missed_turn,FFFF,L,12,0.6646961774409422,False,"Col (1) is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_418_2,fp418_00001,FloorPlan418,0,deviation,wrong_L,R,L,14,0.6343263044637916,False,
+aug_418_3,fp418_00000,FloorPlan418,4,deviation,wrong_R,L,L,14,0.5543992821552098,False,
+aug_419_0,fp419_00006,FloorPlan419,3,collision,missed_turn,FFFF,R,8,0.734928210658089,False,"Toilet_3bc30249 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_419_1,fp419_00003,FloorPlan419,2,collision,missed_turn,F,R,8,0.734928210658089,False,"Toilet_3bc30249 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_419_2,fp419_00001,FloorPlan419,4,deviation,early,R,L,7,0.734928210658089,False,
+aug_419_3,fp419_00000,FloorPlan419,1,deviation,detour,RF,L,10,0.734928210658089,False,
+aug_420_0,fp420_00004,FloorPlan420,4,collision,missed_turn,F,R,11,0.7806157547036003,False,"SideTable_7fbe83c7 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_420_1,fp420_00007,FloorPlan420,5,collision,near,FF,R,5,0.7806157547036003,True,"Bathtub_a1030e06 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_420_2,fp420_00001,FloorPlan420,5,deviation,skip_L,F,L,8,0.5233822706513352,True,
+aug_420_3,fp420_00003,FloorPlan420,9,deviation,skip_R,F,L,9,0.5233822706513352,False,
+aug_5_0,fp5_00002,FloorPlan5,19,collision,missed_turn,FFFF,R,10,0.8751978199011673,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_5_1,fp5_00000,FloorPlan5,16,collision,missed_turn,F,R,12,0.7691059651783692,False,"StandardCounterHeightWidth is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_5_2,fp5_00005,FloorPlan5,4,deviation,early,L,R,7,0.7259435478093186,False,
+aug_5_3,fp5_00004,FloorPlan5,8,deviation,detour,LF,R,11,0.8337324048473632,True,
+aug_6_0,fp6_00000,FloorPlan6,6,collision,missed_turn,F,L,11,0.83272584147926,False,"StandardWallSize is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_6_1,fp6_00007,FloorPlan6,9,collision,near,FF,R,6,0.6454471789332769,True,"OVENDOORBOTTOM.001 is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_6_2,fp6_00001,FloorPlan6,8,deviation,skip_L,F,L,16,0.7267494449830074,False,
+aug_6_3,fp6_00006,FloorPlan6,0,deviation,skip_R,F,R,13,0.6454471789332769,False,
+aug_7_0,fp7_00004,FloorPlan7,7,collision,missed_turn,FF,R,11,0.9342439017647408,False,"StandardDoor1 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_7_1,fp7_00002,FloorPlan7,0,collision,missed_turn,FFFF,L,17,0.48252299235877705,False,"StandardWallSize is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_7_2,fp7_00007,FloorPlan7,0,deviation,wrong_L,R,R,12,0.9342439017647408,False,
+aug_7_3,fp7_00008,FloorPlan7,10,deviation,wrong_R,L,R,12,0.9342439017647408,False,
+aug_8_0,fp8_00005,FloorPlan8,2,collision,missed_turn,FFFF,R,7,1.0290756147794682,False,"Dishwasher (1) is blocking Agent 0 from moving by (0.2500, 0.0000, 0.0000)."
+aug_8_1,fp8_00003,FloorPlan8,0,collision,missed_turn,F,R,16,0.8019429187143796,False,"Wall is blocking Agent 0 from moving by (0.0000, 0.0000, 0.2500)."
+aug_8_2,fp8_00007,FloorPlan8,8,deviation,early,R,L,7,0.6746036525569817,False,
+aug_8_3,fp8_00000,FloorPlan8,6,deviation,detour,LFR,F,10,0.922580637314358,True,
+aug_9_0,fp9_00004,FloorPlan9,9,collision,missed_turn,F,R,14,0.5653361831556164,False,"StandardCounterHeightWidth (2) is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_9_1,fp9_00002,FloorPlan9,16,collision,near,FF,R,6,0.5653361831556164,True,"DiningTable_b7dfc825 is blocking Agent 0 from moving by (0.0000, 0.0000, -0.2500)."
+aug_9_2,fp9_00003,FloorPlan9,7,deviation,skip_L,F,L,15,0.6554580661768594,False,
+aug_9_3,fp9_00001,FloorPlan9,6,deviation,skip_R,F,R,14,0.9382069453527633,False,

@@ -1,0 +1,22 @@
+{
+  "val_sha256": "78ae08d60627325fdcaa5614a5b77c69ea13470063a48f531a223b6e6f8ac40d",
+  "test_sha256": "59e9b109eae66aa1aad993b9f2eb6ca68c534a4435ca791e4447b87c0475d61d",
+  "heldout_sha256": "31a80882cf5269adea1b76b326f99ee7777ce8134f3d93050a50e6b15fd527c6",
+  "M0_rows": 10984,
+  "M1_rows": 10984,
+  "M2_rows": 10984,
+  "M3_rows": 10984,
+  "M4_rows": 7679,
+  "M5_rows": 7852,
+  "A_match_M4_rows": 7679,
+  "A_match_M5_rows": 7852,
+  "unchanged_png": 15000,
+  "new_png": 295,
+  "images_checked": 15295,
+  "high_white_new": 1,
+  "M0_matches_existing": true,
+  "history": 4,
+  "side": 320,
+  "eval_unchanged": true,
+  "sha256": "f5b323673375d175c8e0f7a1cf80cdd4bbbd9bcfa110e5e6b249270a0fdfd122"
+}

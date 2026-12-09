@@ -1,0 +1,4 @@
+policy,train,with_eval,F,L,R,D,stop_invisible,near_continues,visible_near_continues,changed_endpoints,median_saved,avg_stop_distance
+A,10984,15000,8088,1049,1220,627,0,3255,2466,0,0,0.7544
+B,7679,11695,5535,655,862,627,62,0,0,621,5,1.398
+C,7852,11868,5645,678,902,627,0,143,0,617,5,1.3909

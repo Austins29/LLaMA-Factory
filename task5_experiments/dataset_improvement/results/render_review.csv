@@ -1,0 +1,4 @@
+file,white_fraction,mean,std,disposition,reason
+frames/aug_204_2/000.png,0.73042,213.718,74.97,exclude segment,missing wall material
+frames/aug_204_2/001.png,0.614102,227.931,36.745,exclude segment,missing wall material
+frames/aug_409_3/000.png,0.438232,239.053,16.788,retain,"pale close-up, no source outlier in layout"
