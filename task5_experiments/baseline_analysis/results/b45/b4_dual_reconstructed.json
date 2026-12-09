@@ -1,0 +1,375 @@
+{
+  "provenance": "Reconstructed from archived chat contact sheet, reported object boxes and original episode RGB. Zero-based indices. Original plan file unavailable.",
+  "rows": [
+    {
+      "eid": "fp324_00000",
+      "i": 4,
+      "scene": "FloorPlan324",
+      "room": "bedroom",
+      "image": "data/frames/fp324_00000/004.jpg",
+      "sha256": "6779d78d48ae65337af9b8c78968f5412fdc0ca1a5cdf62188d84dc2c28a15da",
+      "pose": {
+        "x": 1.0,
+        "y": 0.9020034074783325,
+        "z": 0.25,
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "MoveAhead",
+        "RotateRight",
+        "MoveAhead"
+      ],
+      "targets": [
+        {
+          "t": "Bed",
+          "a": "R",
+          "box": [
+            299,
+            356,
+            447,
+            447
+          ]
+        },
+        {
+          "t": "Dresser",
+          "a": "F",
+          "box": [
+            75,
+            284,
+            192,
+            447
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp323_00001",
+      "i": 6,
+      "scene": "FloorPlan323",
+      "room": "bedroom",
+      "image": "data/frames/fp323_00001/006.jpg",
+      "sha256": "305948f56ded74d24d0a4e1b9a3ccfa366ff07b7cd287b685d276094cf57e633",
+      "pose": {
+        "x": 1.25,
+        "y": 0.9009991884231567,
+        "z": -2.0,
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "MoveAhead",
+        "MoveAhead",
+        "MoveAhead"
+      ],
+      "targets": [
+        {
+          "t": "Sofa",
+          "a": "L",
+          "box": [
+            0,
+            341,
+            115,
+            447
+          ]
+        },
+        {
+          "t": "Desk",
+          "a": "F",
+          "box": [
+            353,
+            317,
+            447,
+            443
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp321_00000",
+      "i": 1,
+      "scene": "FloorPlan321",
+      "room": "bedroom",
+      "image": "data/frames/fp321_00000/001.jpg",
+      "sha256": "f8066d81ae0140a4c0f65a17ecc5447be2e9e73cf91c57b80c5f0071b6e85328",
+      "pose": {
+        "x": 2.5,
+        "y": 0.9009991884231567,
+        "z": 0.75,
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "RotateRight"
+      ],
+      "targets": [
+        {
+          "t": "ArmChair",
+          "a": "F",
+          "box": [
+            297,
+            269,
+            417,
+            374
+          ]
+        },
+        {
+          "t": "Bed",
+          "a": "R",
+          "box": [
+            295,
+            387,
+            447,
+            447
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp322_00001",
+      "i": 3,
+      "scene": "FloorPlan322",
+      "room": "bedroom",
+      "image": "data/frames/fp322_00001/003.jpg",
+      "sha256": "6ce41c683dc8425deb02c34eac7767e9083036faf6ba67561f0976056a281cc2",
+      "pose": {
+        "x": 0.75,
+        "y": 0.9017602801322937,
+        "z": -1.25,
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "MoveAhead",
+        "RotateLeft"
+      ],
+      "targets": [
+        {
+          "t": "Bed",
+          "a": "L",
+          "box": [
+            0,
+            316,
+            192,
+            447
+          ]
+        },
+        {
+          "t": "Dresser",
+          "a": "F",
+          "box": [
+            338,
+            263,
+            447,
+            424
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp23_00002",
+      "i": 5,
+      "scene": "FloorPlan23",
+      "room": "kitchen",
+      "image": "data/frames/fp23_00002/005.jpg",
+      "sha256": "071eaca85361cf6b4d550287c7d36e66489a711a78c44350f3fe54a891d69b12",
+      "pose": {
+        "x": -4.0,
+        "y": 0.9009994864463806,
+        "z": -2.25,
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "RotateRight",
+        "MoveAhead",
+        "RotateLeft"
+      ],
+      "targets": [
+        {
+          "t": "DiningTable",
+          "a": "F",
+          "box": [
+            0,
+            297,
+            297,
+            447
+          ]
+        },
+        {
+          "t": "Fridge",
+          "a": "L",
+          "box": [
+            92,
+            193,
+            167,
+            296
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp23_00005",
+      "i": 2,
+      "scene": "FloorPlan23",
+      "room": "kitchen",
+      "image": "data/frames/fp23_00005/002.jpg",
+      "sha256": "52eb94af09fd3ebcab7704d5f2d569800f877590041d311219a043260eccad59",
+      "pose": {
+        "x": -4.0,
+        "y": 0.9009994864463806,
+        "z": -1.75,
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "RotateRight",
+        "MoveAhead"
+      ],
+      "targets": [
+        {
+          "t": "DiningTable",
+          "a": "F",
+          "box": [
+            27,
+            297,
+            397,
+            447
+          ]
+        },
+        {
+          "t": "Fridge",
+          "a": "L",
+          "box": [
+            125,
+            193,
+            195,
+            296
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp223_00003",
+      "i": 4,
+      "scene": "FloorPlan223",
+      "room": "living_room",
+      "image": "data/frames/fp223_00003/004.jpg",
+      "sha256": "eaa37200f662e66d842139fa2af4bf0d2b3d8a9968a3b4f04d904ba09f7f99e5",
+      "pose": {
+        "x": -1.25,
+        "y": 0.9009991884231567,
+        "z": -0.75,
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "MoveAhead",
+        "MoveAhead",
+        "RotateLeft"
+      ],
+      "targets": [
+        {
+          "t": "Television",
+          "a": "F",
+          "box": [
+            151,
+            228,
+            215,
+            280
+          ]
+        },
+        {
+          "t": "Sofa",
+          "a": "L",
+          "box": [
+            0,
+            300,
+            28,
+            422
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "eid": "fp221_00000",
+      "i": 9,
+      "scene": "FloorPlan221",
+      "room": "living_room",
+      "image": "data/frames/fp221_00000/009.jpg",
+      "sha256": "42de6c8d666986d9d56101759b10bb712d81fd3781ba3b685ec4976ce2c3d227",
+      "pose": {
+        "x": -1.75,
+        "y": 0.9984914064407349,
+        "z": -0.0,
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "history": [
+        "MoveAhead",
+        "MoveAhead",
+        "MoveAhead",
+        "RotateLeft"
+      ],
+      "targets": [
+        {
+          "t": "DiningTable",
+          "a": "FR",
+          "box": [
+            337,
+            337,
+            447,
+            447
+          ]
+        },
+        {
+          "t": "SideTable",
+          "a": "L",
+          "box": [
+            23,
+            283,
+            113,
+            370
+          ]
+        }
+      ],
+      "prior_predictions": [
+        "F",
+        "F"
+      ]
+    }
+  ]
+}
